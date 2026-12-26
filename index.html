@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FreshNest | Fresh Groceries</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+      🌿 Freshness at your doorstep | Free delivery on orders above ₹499
+      <a href="products.html">Shop Now</a>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="top">
+      <a href="index.html" class="logo">
+        <span>F✳</span>
+        fresh<span>nest</span>
+        <small>GOOD FOOD. GOOD MOOD.</small>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle">☰</button>
+
+      <nav id="mainNav">
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <form id="searchForm">
+          <input
+            type="search"
+            id="siteSearch"
+            placeholder="Search groceries..."
+          />
+        </form>
+
+        <a href="cart.html" class="cart">
+          🛒 Cart <span id="cartCount">0</span>
+        </a>
+
+        
+<!-- PROFILE DROPDOWN -->
+<div class="profile-dropdown" id="profileDropdown">
+
+  <button
+      type="button"
+      class="profile-icon-btn"
+      id="profileToggle"
+      aria-label="Account menu"
+      aria-expanded="false"
+  >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="8" r="3.5"></circle>
+          <path d="M5 20c.5-4 3-6 7-6s6.5 2 7 6"></path>
+      </svg>
+  </button>
+
+  <div class="profile-menu" id="profileMenu">
+
+      <div class="profile-menu-heading">
+          <span class="profile-menu-label">YOUR ACCOUNT</span>
+          <h3>Welcome to FreshNest!</h3>
+          <p>Login or create an account to continue.</p>
+      </div>
+
+      <div class="profile-menu-links">
+
+          <a href="login.html" class="profile-menu-link">
+
+              <span class="profile-link-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M10 17l5-5-5-5"></path>
+                      <path d="M15 12H3"></path>
+                      <path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"></path>
+                  </svg>
+              </span>
+
+              <span>Login</span>
+
+              <span class="profile-arrow">›</span>
+
+          </a>
+
+          <a href="register.html" class="profile-menu-link">
+
+              <span class="profile-link-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="9" cy="8" r="3"></circle>
+                      <path d="M3 20c.5-4 2.5-6 6-6 2 0 3.5.7 4.5 2"></path>
+                      <path d="M19 13v8M15 17h8"></path>
+                  </svg>
+              </span>
+
+              <span>Sign Up</span>
+
+              <span class="profile-arrow">›</span>
+
+          </a>
+
+      </div>
+
+      <div class="profile-menu-footer">
+          Fresh choices, happier living.
+      </div>
+
+  </div>
+
+</div>
+
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">YOUR NEIGHBOURHOOD GROCERY STORE</span>
+
+          <h1>
+            Fresh choices.<br />
+            <em>Happier living.</em>
+          </h1>
+
+          <p>
+            Bring home the goodness of farm-fresh produce, everyday essentials
+            and pantry favourites — carefully picked for you.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="products.html" class="btn">Shop Groceries ↗</a>
+            <a href="categories.html" class="text-link">
+              Explore Categories →
+            </a>
+          </div>
+
+          <div class="hero-note">
+            <strong>2,000+ Happy Families</strong>
+            <small>Freshness they can count on.</small>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="fresh-badge">
+            <strong>100%</strong>
+            Freshness Promise
+          </div>
+          <div class="image-note">✦ Picked with care</div>
+        </div>
+      </section>
+
+      <!-- BENEFITS -->
+      <section class="benefits">
+        <div>
+          🌱 <strong>Farm Fresh</strong><small>Picked for quality</small>
+        </div>
+        <div>
+          🚚 <strong>Quick Delivery</strong><small>At your doorstep</small>
+        </div>
+        <div>
+          ♡ <strong>Carefully Chosen</strong
+          ><small>Goodness in every pick</small>
+        </div>
+        <div>
+          ₹ <strong>Great Value</strong><small>Prices you'll love</small>
+        </div>
+      </section>
+
+      <!-- CATEGORIES -->
+      <section class="section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</span>
+            <h2>Shop by <em>Category</em></h2>
+            <p>All your everyday favourites, thoughtfully organised.</p>
+          </div>
+          <a href="categories.html" class="text-link">View All →</a>
+        </div>
+
+        <div class="category-grid">
+          <a href="categories.html" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=500"
+              alt="Fruits"
+            />
+            <h3>Fresh Fruits</h3>
+            <p>Nature's sweet treats</p>
+            <span>Explore ↗</span>
+          </a>
+
+          <a href="categories.html" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500"
+              alt="Vegetables"
+            />
+            <h3>Vegetables</h3>
+            <p>Fresh from the farm</p>
+            <span>Explore ↗</span>
+          </a>
+
+          <a href="categories.html" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=500"
+              alt="Dairy"
+            />
+            <h3>Dairy Products</h3>
+            <p>Daily creamy goodness</p>
+            <span>Explore ↗</span>
+          </a>
+
+          <a href="categories.html" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500"
+              alt="Bakery"
+            />
+            <h3>Grains & Bakery</h3>
+            <p>Pantry essentials</p>
+            <span>Explore ↗</span>
+          </a>
+
+          <a href="categories.html" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1599490659213-e2b9527bd087?w=500"
+              alt="Snacks"
+            />
+            <h3>Snacks</h3>
+            <p>Little happy bites</p>
+            <span>Explore ↗</span>
+          </a>
+
+          <a href="categories.html" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1563453392212-326f5e854473?w=500"
+              alt="Home care"
+            />
+            <h3>Home Care</h3>
+            <p>For a cleaner home</p>
+            <span>Explore ↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- OFFER BANNER -->
+      <section class="offer-banner">
+        <div>
+          <span class="eyebrow">A FRESH DEAL FOR YOU</span>
+          <h2>Good Things Come<br />in <em>Great Offers.</em></h2>
+          <p>Stock up on your favourites and make every grocery run count.</p>
+          <a href="products.html" class="btn light-btn">Explore Offers ↗</a>
+        </div>
+
+        <div class="offer-discount">
+          <small>UP TO</small>
+          <strong>25%</strong>
+          <span>OFF</span>
+        </div>
+      </section>
+
+      <!-- BEST SELLERS -->
+      <section class="section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">CUSTOMER FAVOURITES</span>
+            <h2>Best Sellers, <em>Better Days.</em></h2>
+            <p>Everyday essentials everyone is adding to their basket.</p>
+          </div>
+          <a href="products.html" class="text-link">Shop All Products →</a>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600"
+              alt="Apples"
+            />
+            <span class="tag">POPULAR</span>
+            <div class="product-info">
+              <small>FRUITS</small>
+              <h3>Fresh Red Apples</h3>
+              <p>1 kg</p>
+              <strong>₹160</strong>
+              <button
+                class="add-btn"
+                data-product="Fresh Red Apples"
+                data-price="160"
+              >
+                + Add
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=600"
+              alt="Tomatoes"
+            />
+            <span class="tag">SAVE 15%</span>
+            <div class="product-info">
+              <small>VEGETABLES</small>
+              <h3>Farm Fresh Tomatoes</h3>
+              <p>1 kg</p>
+              <strong>₹40</strong>
+              <button
+                class="add-btn"
+                data-product="Farm Fresh Tomatoes"
+                data-price="40"
+              >
+                + Add
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=600"
+              alt="Milk"
+            />
+            <span class="tag">DAILY PICK</span>
+            <div class="product-info">
+              <small>DAIRY</small>
+              <h3>Creamy Whole Milk</h3>
+              <p>500 ml</p>
+              <strong>₹32</strong>
+              <button
+                class="add-btn"
+                data-product="Creamy Whole Milk"
+                data-price="32"
+              >
+                + Add
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600"
+              alt="Bananas"
+            />
+            <span class="tag">FRESH PICK</span>
+            <div class="product-info">
+              <small>FRUITS</small>
+              <h3>Golden Bananas</h3>
+              <p>1 dozen</p>
+              <strong>₹50</strong>
+              <button
+                class="add-btn"
+                data-product="Golden Bananas"
+                data-price="50"
+              >
+                + Add
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ABOUT FEATURE -->
+      <section class="about-feature">
+        <div class="about-photo"></div>
+
+        <div>
+          <span class="eyebrow">FROM THE EARTH, WITH LOVE</span>
+          <h2>Make Room for<br /><em>Something Fresh.</em></h2>
+          <p>
+            We believe the best meals begin with the best ingredients. That's
+            why we bring together fresh produce and everyday staples you can
+            feel good about serving.
+          </p>
+          <ul>
+            <li>✓ Carefully selected produce</li>
+            <li>✓ Quality checked essentials</li>
+            <li>✓ Everyday value for your family</li>
+          </ul>
+          <a href="about.html" class="btn">Our Fresh Promise ↗</a>
+        </div>
+      </section>
+
+      <!-- FRESH COLLECTION -->
+      <section class="section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">GREEN, GOOD & GORGEOUS</span>
+            <h2>Fresh from the <em>Farm.</em></h2>
+            <p>Colourful produce to brighten your plate and your day.</p>
+          </div>
+        </div>
+
+        <div class="collection-grid">
+          <a href="products.html" class="collection-card vegetables">
+            <div>
+              <small>THE GREEN GOODNESS</small>
+              <h2>Veggies for<br />Every Recipe.</h2>
+              <span>Shop Vegetables ↗</span>
+            </div>
+          </a>
+
+          <a href="products.html" class="collection-card fruits">
+            <div>
+              <small>NATURE'S COLOUR PALETTE</small>
+              <h2>Fruitful<br />Moments.</h2>
+              <span>Shop Fruits ↗</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- WHY CHOOSE US -->
+      <section class="why-section">
+        <div class="section-heading centered">
+          <div>
+            <span class="eyebrow">THE FRESHNEST DIFFERENCE</span>
+            <h2>More Than Groceries.<br /><em>A Little More Care.</em></h2>
+            <p>Because what you bring home matters.</p>
+          </div>
+        </div>
+
+        <div class="why-grid">
+          <article>
+            <span>01</span>
+            <div class="why-icon">✿</div>
+            <h3>Freshness First</h3>
+            <p>We put freshness at the heart of every product selection.</p>
+          </article>
+
+          <article>
+            <span>02</span>
+            <div class="why-icon">♡</div>
+            <h3>Picked with Care</h3>
+            <p>Thoughtful choices for the people and meals you love.</p>
+          </article>
+
+          <article>
+            <span>03</span>
+            <div class="why-icon">⌁</div>
+            <h3>Easy Shopping</h3>
+            <p>A simple and convenient way to find your daily essentials.</p>
+          </article>
+
+          <article>
+            <span>04</span>
+            <div class="why-icon">✦</div>
+            <h3>Great Value</h3>
+            <p>Quality products and friendly prices for your household.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="steps-section">
+        <div class="section-heading centered">
+          <div>
+            <span class="eyebrow">SIMPLE AS 1, 2, 3</span>
+            <h2>Fresh Groceries, <em>Made Easy.</em></h2>
+            <p>Three little steps between you and a happier pantry.</p>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <article>
+            <b>01</b>
+            <div>⌕</div>
+            <h3>Find Your Favourites</h3>
+            <p>Browse fresh produce and daily essentials.</p>
+          </article>
+
+          <article>
+            <b>02</b>
+            <div>🛒</div>
+            <h3>Add to Your Basket</h3>
+            <p>Choose what you need and review your basket.</p>
+          </article>
+
+          <article>
+            <b>03</b>
+            <div>⌂</div>
+            <h3>Get It Delivered</h3>
+            <p>Complete the demo checkout and enjoy shopping.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section class="section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">KIND WORDS, HAPPY HOMES</span>
+            <h2>FreshNest <em>Love Notes.</em></h2>
+            <p>A few words from our demo community.</p>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article>
+            <div class="stars">★★★★★</div>
+            <p>
+              "The website makes finding everyday groceries feel so simple. Love
+              the fresh experience!"
+            </p>
+            <strong>Anaya S.</strong>
+            <small>Happy Customer</small>
+          </article>
+
+          <article>
+            <div class="stars">★★★★★</div>
+            <p>
+              "A lovely selection of essentials and a really easy shopping
+              journey."
+            </p>
+            <strong>Rohan K.</strong>
+            <small>Happy Customer</small>
+          </article>
+
+          <article>
+            <div class="stars">★★★★★</div>
+            <p>
+              "FreshNest is my kind of grocery store — welcoming and full of
+              everyday favourites."
+            </p>
+            <strong>Meera F.</strong>
+            <small>Happy Customer</small>
+          </article>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER -->
+      <section class="newsletter">
+        <div>
+          <span class="eyebrow">A FRESH NOTE IN YOUR INBOX</span>
+          <h2>Good Things Are<br />Growing Here.</h2>
+          <p>Sign up for fresh updates, seasonal picks and demo offers.</p>
+        </div>
+
+        <form id="newsletterForm">
+          <label for="newsletterEmail">Your email address</label>
+          <div>
+            <input
+              type="email"
+              id="newsletterEmail"
+              placeholder="you@example.com"
+              required
+            />
+            <button type="submit">Join the Nest ↗</button>
+          </div>
+          <small id="newsletterMessage">Demo subscription only.</small>
+        </form>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section faq-section">
+        <div class="section-heading centered">
+          <div>
+            <span class="eyebrow">GOOD TO KNOW</span>
+            <h2>A Few <em>Fresh Answers.</em></h2>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>What can I find at FreshNest?</summary>
+            <p>
+              Fruits, vegetables, dairy, grains, snacks, beverages, household
+              items and personal care essentials.
+            </p>
+          </details>
+
+          <details>
+            <summary>Are the offers and prices real?</summary>
+            <p>
+              No. All products, prices and offers are sample information for
+              this frontend demonstration.
+            </p>
+          </details>
+
+          <details>
+            <summary>Can I add products to my cart?</summary>
+            <p>
+              Yes. You can add demo products and view the cart total. Cart data
+              is stored in your browser.
+            </p>
+          </details>
+
+          <details>
+            <summary>Can I place a real grocery order?</summary>
+            <p>
+              No. This project has no backend, payment gateway or real order
+              processing.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo footer-logo">
+            F✳ fresh<span>nest</span>
+          </a>
+          <p>
+            Fresh choices for happier homes. Your everyday grocery destination.
+          </p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">Our Story</a>
+          <a href="products.html">All Products</a>
+          <a href="categories.html">Categories</a>
+        </div>
+
+        <div>
+          <h3>Customer Care</h3>
+          <a href="contact.html">Contact Us</a>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="checkout.html">Checkout</a>
+        </div>
+
+        <div>
+          <h3>Say Hello</h3>
+          <p>✉ hello@freshnest.com</p>
+          <p>☎ +91 98765 43210</p>
+          <p>⌂ Mumbai, Maharashtra</p>
+          <p>Mon–Sun · 8 AM–10 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 FreshNest. All Rights Reserved.</p>
+        <!-- <p>CRAFTED WITH CARE · GROWN WITH LOVE ✳</p> -->
+        <!-- <small>Student demo website. No real orders accepted.</small> -->
+      </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+      ↑
+    </button>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

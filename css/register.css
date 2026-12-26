@@ -1,0 +1,380 @@
+/* =====================================
+   FRESHNEST REGISTRATION PAGE
+===================================== */
+
+.register-section {
+  background: #f8f9f3;
+  padding: 65px 8%;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 65px;
+  min-height: 720px;
+}
+
+/* LEFT INTRO */
+
+.register-intro {
+  padding: 20px 0;
+}
+
+.register-eyebrow {
+  color: #83a65d;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.register-intro h1 {
+  font-family: "Playfair Display", serif;
+  color: #173f30;
+  font-size: clamp(42px, 5vw, 64px);
+  line-height: 1.12;
+  margin: 23px 0;
+}
+
+.register-intro h1 em {
+  display: block;
+  color: #83a65d;
+}
+
+.register-intro > p {
+  font-family: "DM Sans", sans-serif;
+  color: #89948b;
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 430px;
+}
+
+/* BENEFITS */
+
+.register-benefits {
+  margin-top: 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.register-benefit {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.benefit-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e9f0df;
+  color: #63874a;
+  font-size: 22px;
+}
+
+.register-benefit h3 {
+  color: #173f30;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  margin: 0 0 4px;
+}
+
+.register-benefit p {
+  color: #89948b;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  margin: 0;
+}
+
+.register-decoration {
+  margin-top: 45px;
+  color: #a4b48e;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* FORM CARD */
+
+.register-form-section {
+  display: flex;
+  justify-content: center;
+}
+
+.register-card {
+  background: #ffffff;
+  border: 1px solid #e9ede5;
+  width: 100%;
+  max-width: 540px;
+  padding: 38px 40px;
+  box-shadow: 0 15px 45px rgba(23, 63, 48, 0.055);
+}
+
+.register-card-heading {
+  margin-bottom: 27px;
+}
+
+.register-card-heading h2 {
+  color: #173f30;
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  margin: 12px 0 8px;
+}
+
+.register-card-heading h2 span {
+  color: #83a65d;
+}
+
+.register-card-heading p {
+  color: #89948b;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* INPUT FIELDS */
+
+.register-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.register-field {
+  margin-bottom: 17px;
+}
+
+.register-field label {
+  display: block;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: #173f30;
+  margin-bottom: 8px;
+}
+
+.register-field input {
+  width: 100%;
+  height: 45px;
+  padding: 0 13px;
+  border: 1px solid #e3e9df;
+  border-radius: 4px;
+  outline: none;
+  background: #ffffff;
+  color: #173f30;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  transition: 0.2s ease;
+  box-sizing: border-box;
+}
+
+.register-field input::placeholder {
+  color: #a7afa6;
+}
+
+.register-field input:focus {
+  border-color: #83a65d;
+  box-shadow: 0 0 0 3px rgba(131, 166, 93, 0.09);
+}
+
+.register-input-wrap {
+  display: flex;
+  align-items: center;
+  border: 1px solid #e3e9df;
+  border-radius: 4px;
+  height: 45px;
+  padding: 0 12px;
+  gap: 10px;
+  color: #83a65d;
+}
+
+.register-input-wrap:focus-within {
+  border-color: #83a65d;
+  box-shadow: 0 0 0 3px rgba(131, 166, 93, 0.09);
+}
+
+.register-input-wrap input {
+  border: none;
+  box-shadow: none;
+  outline: none;
+  height: 100%;
+  padding: 0;
+  flex: 1;
+  min-width: 0;
+}
+
+.register-input-wrap input:focus {
+  box-shadow: none;
+}
+
+.password-toggle {
+  border: none;
+  background: transparent;
+  color: #63874a;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.field-hint {
+  display: block;
+  color: #9aa397;
+  font-size: 10px;
+  margin-top: 6px;
+}
+
+/* TERMS */
+
+.terms-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 5px 0 15px;
+  color: #89948b;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  line-height: 1.7;
+  cursor: pointer;
+}
+
+.terms-label input {
+  margin-top: 3px;
+  accent-color: #173f30;
+  cursor: pointer;
+}
+
+.terms-label a {
+  color: #63874a;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* MESSAGE */
+
+.register-message {
+  display: none;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.register-message.error {
+  display: block;
+  color: #a33e37;
+  background: #fff0ed;
+}
+
+.register-message.success {
+  display: block;
+  color: #32683e;
+  background: #edf6e9;
+}
+
+/* SUBMIT BUTTON */
+
+.register-submit-btn {
+  width: 100%;
+  height: 49px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 3px;
+  background: #173f30;
+  color: #ffffff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.register-submit-btn:hover {
+  background: #83a65d;
+}
+
+.register-submit-btn span {
+  font-size: 18px;
+}
+
+/* LOGIN LINK */
+
+.register-login-link {
+  text-align: center;
+  margin-top: 20px;
+  color: #89948b;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+}
+
+.register-login-link a {
+  color: #63874a;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.register-login-link a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .register-section {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 50px 6%;
+  }
+
+  .register-intro {
+    text-align: center;
+  }
+
+  .register-intro > p {
+    margin: auto;
+  }
+
+  .register-benefits {
+    max-width: 380px;
+    margin: 30px auto;
+    text-align: left;
+  }
+
+  .register-decoration {
+    display: none;
+  }
+}
+
+@media (max-width: 550px) {
+  .register-section {
+    padding: 35px 5%;
+  }
+
+  .register-card {
+    padding: 27px 20px;
+  }
+
+  .register-card-heading h2 {
+    font-size: 28px;
+  }
+
+  .register-field-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .register-intro h1 {
+    font-size: 42px;
+  }
+}

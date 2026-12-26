@@ -1,0 +1,1891 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Shop Groceries | FreshNest</title>
+
+    <!-- Common Website CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Products Page CSS -->
+    <link rel="stylesheet" href="css/products.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+      🌿 Freshness at your doorstep | Free delivery on orders above ₹499
+      <a href="products.html">Shop Now</a>
+    </div>
+
+    <!-- NAVBAR: SAME AS HOME PAGE -->
+    <header class="navbar" id="top">
+      <a href="index.html" class="logo">
+        <span>F✳</span>
+        fresh<span>nest</span>
+        <small>GOOD FOOD. GOOD MOOD.</small>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle">☰</button>
+
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <form id="searchForm">
+          <input
+            type="search"
+            id="siteSearch"
+            placeholder="Search groceries..."
+          />
+        </form>
+
+        <a href="cart.html" class="cart">
+          🛒 Cart <span id="cartCount">0</span>
+        </a>
+
+        <!-- USER PROFILE DROPDOWN -->
+        <div class="profile-dropdown" id="profileDropdown">
+          <button
+            type="button"
+            class="profile-icon-btn"
+            id="profileToggle"
+            aria-label="Open account menu"
+            aria-expanded="false"
+          >
+            <i class="fa-regular fa-user"></i>
+          </button>
+
+          <div class="profile-menu" id="profileMenu">
+            <div class="profile-menu-heading">
+              <span class="profile-menu-label">YOUR ACCOUNT</span>
+              <h3>Welcome to FreshNest!</h3>
+              <p>Login or create an account to continue.</p>
+            </div>
+
+            <div class="profile-menu-links">
+              <a href="login.html" class="profile-menu-link">
+                <span class="profile-link-icon">
+                  <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </span>
+                <span>Login</span>
+                <i class="fa-solid fa-chevron-right profile-arrow"></i>
+              </a>
+
+              <a href="register.html" class="profile-menu-link">
+                <span class="profile-link-icon">
+                  <i class="fa-solid fa-user-plus"></i>
+                </span>
+                <span>Sign Up</span>
+                <i class="fa-solid fa-chevron-right profile-arrow"></i>
+              </a>
+            </div>
+
+            <div class="profile-menu-footer">
+              <i class="fa-solid fa-leaf"></i>
+              Fresh choices, happier living.
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- PRODUCTS HERO -->
+    <section class="products-hero">
+      <div class="products-hero-content">
+        <span class="products-eyebrow">
+          <i class="fa-solid fa-leaf"></i>
+          THE FRESHNEST MARKETPLACE
+        </span>
+
+        <h1>
+          Good Food.
+          <span>Great Choices.</span>
+          Every Day.
+        </h1>
+
+        <p>
+          Discover freshly produce, everyday essentials and delicious favourites
+          — all in one place. Make every grocery basket a little more special.
+        </p>
+
+        <div class="products-hero-actions">
+          <a href="#all-products" class="products-main-btn">
+            Explore Products
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <span class="hero-note">
+            <i class="fa-solid fa-seedling"></i>
+            Fresh picks for your home
+          </span>
+        </div>
+      </div>
+
+      <div class="products-hero-visual">
+        <img
+          src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200"
+          alt="Fresh colourful grocery produce"
+        />
+
+        <div class="hero-sticker">
+          <span>FRESH</span>
+          <strong>Everyday</strong>
+          <small>Goodness matters</small>
+        </div>
+
+        <div class="hero-product-note">
+          <i class="fa-solid fa-basket-shopping"></i>
+          <span>Fill your basket with goodness.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOPPING BENEFITS STRIP -->
+    <section class="shop-benefits">
+      <div class="shop-benefit">
+        <i class="fa-solid fa-leaf"></i>
+        <div>
+          <h3>Fresh Selections</h3>
+          <p>Everyday grocery choices</p>
+        </div>
+      </div>
+
+      <div class="shop-benefit">
+        <i class="fa-solid fa-tags"></i>
+        <div>
+          <h3>Great Value</h3>
+          <p>Offers worth exploring</p>
+        </div>
+      </div>
+
+      <div class="shop-benefit">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <div>
+          <h3>Easy Shopping</h3>
+          <p>Simple and convenient</p>
+        </div>
+      </div>
+
+      <div class="shop-benefit">
+        <i class="fa-solid fa-heart"></i>
+        <div>
+          <h3>Made for Homes</h3>
+          <p>Everyday essentials</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORY SECTION -->
+    <section class="product-categories">
+      <div class="product-section-heading">
+        <div>
+          <span class="products-eyebrow">SHOP BY CATEGORY</span>
+          <h2>Find Your <em>Fresh Favourites.</em></h2>
+          <p>Explore the collections that make everyday shopping easier.</p>
+        </div>
+
+        <a href="#all-products" class="view-all-link">
+          View all products <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="category-showcase">
+        <button class="category-tile active" data-category="all">
+          <div class="category-image">
+            <img
+              src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=500"
+              alt="All groceries"
+            />
+          </div>
+          <span>All Products</span>
+          <small>Explore everything</small>
+        </button>
+
+        <button class="category-tile" data-category="fruits">
+          <div class="category-image">
+            <img
+              src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=500"
+              alt="Fruits"
+            />
+          </div>
+          <span>Fruits</span>
+          <small>Naturally delicious</small>
+        </button>
+
+        <button class="category-tile" data-category="vegetables">
+          <div class="category-image">
+            <img
+              src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500"
+              alt="Vegetables"
+            />
+          </div>
+          <span>Vegetables</span>
+          <small>Fresh from the farm</small>
+        </button>
+
+        <button class="category-tile" data-category="dairy">
+          <div class="category-image">
+            <img
+              src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=500"
+              alt="Dairy and eggs"
+            />
+          </div>
+          <span>Dairy & Eggs</span>
+          <small>Daily goodness</small>
+        </button>
+
+        <button class="category-tile" data-category="bakery">
+          <div class="category-image">
+            <img
+              src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500"
+              alt="Bakery"
+            />
+          </div>
+          <span>Bakery</span>
+          <small>Freshly baked</small>
+        </button>
+
+        <button class="category-tile" data-category="grains">
+          <div class="category-image">
+            <img
+              src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=500"
+              alt="Rice and grains"
+            />
+          </div>
+          <span>Rice & Grains</span>
+          <small>Pantry favourites</small>
+        </button>
+
+        <button class="category-tile" data-category="snacks">
+          <div class="category-image">
+            <img
+              src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=600"
+              alt="Snacks"
+            />
+          </div>
+          <span>Snacks</span>
+          <small>Little indulgences</small>
+        </button>
+
+        <button class="category-tile" data-category="beverages">
+          <div class="category-image">
+            <img
+              src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500"
+              alt="Beverages"
+            />
+          </div>
+          <span>Beverages</span>
+          <small>Refresh your day</small>
+        </button>
+
+        <button class="category-tile" data-category="household">
+          <div class="category-image">
+            <img
+              src="https://images.unsplash.com/photo-1543168256-418811576931?w=600"
+              alt="Household essentials"
+            />
+          </div>
+          <span>Household Essentials</span>
+          <small>Everyday home care</small>
+        </button>
+      </div>
+    </section>
+
+    <!-- SPECIAL OFFER BANNER -->
+    <section class="products-offer">
+      <div class="offer-copy">
+        <span>THE EVERYDAY GOODNESS SALE</span>
+        <h2>A Little More Freshness.<br />A Little More Savings.</h2>
+        <p>
+          Explore selected grocery favourites at special demo prices. Your next
+          basket is waiting!
+        </p>
+
+        <a href="#all-products">
+          Discover the offers
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="offer-visual">
+        <img
+          src="https://images.unsplash.com/photo-1543168256-418811576931?w=700"
+          alt="Fresh grocery shopping basket"
+        />
+        <div class="offer-round">
+          <small>UP TO</small>
+          <strong>30%</strong>
+          <span>OFF</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALL PRODUCTS -->
+    <section class="all-products-section" id="all-products">
+      <div class="product-section-heading">
+        <div>
+          <span class="products-eyebrow">HANDPICKED FOR YOUR HOME</span>
+          <h2>Explore Our <em>Products.</em></h2>
+          <p>Find your daily essentials and little favourites.</p>
+        </div>
+      </div>
+
+      <!-- PRODUCT TOOLBAR -->
+      <div class="product-toolbar">
+        <div class="product-search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input
+            type="search"
+            id="productSearch"
+            placeholder="Search fruits, vegetables, dairy..."
+          />
+        </div>
+
+        <div class="product-sort-box">
+          <label for="productSort">Sort by:</label>
+          <select id="productSort">
+            <option value="default">Recommended</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-filter-buttons">
+        <button class="filter-btn active" data-category="all">
+          All Products
+        </button>
+        <button class="filter-btn" data-category="fruits">Fruits</button>
+        <button class="filter-btn" data-category="vegetables">
+          Vegetables
+        </button>
+        <button class="filter-btn" data-category="dairy">Dairy & Eggs</button>
+        <button class="filter-btn" data-category="bakery">Bakery</button>
+        <button class="filter-btn" data-category="grains">Rice & Grains</button>
+        <button class="filter-btn" data-category="snacks">Snacks</button>
+        <button class="filter-btn" data-category="beverages">Beverages</button>
+        <button class="filter-btn" data-category="household">
+          Household Essentials
+        </button>
+      </div>
+
+      <div class="product-result-info">
+        <p>Showing <strong id="productCount">12</strong> products</p>
+        <span>Fresh picks, just for you ✳</span>
+      </div>
+
+      <!-- PRODUCT GRID -->
+      <div class="fresh-product-grid" id="productGrid">
+        <!-- PRODUCT 1 -->
+        <article
+          class="fresh-product-card"
+          data-category="vegetables"
+          data-name="Fresh Tomatoes"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge">BESTSELLER</span>
+            <img
+              src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=600"
+              alt="Fresh tomatoes"
+            />
+            <button
+              class="product-wishlist"
+              aria-label="Add tomatoes to wishlist"
+            >
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">VEGETABLES</span>
+            <h3>Fresh Tomatoes</h3>
+            <div class="product-rating">★★★★★ <small>(4.8)</small></div>
+            <div class="product-price-row">
+              <div>
+                <strong>₹40</strong><del>₹50</del><small>/ 500 g</small>
+              </div>
+              <button
+                class="add-btn"
+                data-product="Fresh Tomatoes"
+                data-price="40"
+                aria-label="Add Fresh Tomatoes to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 2 -->
+        <article
+          class="fresh-product-card"
+          data-category="fruits"
+          data-name="Red Apples"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge discount-badge">20% OFF</span>
+            <img
+              src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600"
+              alt="Red apples"
+            />
+            <button
+              class="product-wishlist"
+              aria-label="Add apples to wishlist"
+            >
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">FRUITS</span>
+            <h3>Red Apples</h3>
+            <div class="product-rating">★★★★★ <small>(4.9)</small></div>
+            <div class="product-price-row">
+              <div>
+                <strong>₹160</strong><del>₹200</del><small>/ 1 kg</small>
+              </div>
+              <button
+                class="add-btn"
+                data-product="Red Apples"
+                data-price="160"
+                aria-label="Add Red Apples to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 3 -->
+        <article
+          class="fresh-product-card"
+          data-category="dairy"
+          data-name="Fresh Milk"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge">DAILY PICK</span>
+            <img
+              src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=600"
+              alt="Fresh milk"
+            />
+            <button class="product-wishlist" aria-label="Add milk to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">DAIRY</span>
+            <h3>Fresh Milk</h3>
+            <div class="product-rating">★★★★☆ <small>(4.6)</small></div>
+            <div class="product-price-row">
+              <div>
+                <strong>₹32</strong><del>₹36</del><small>/ 500 ml</small>
+              </div>
+              <button
+                class="add-btn"
+                data-product="Fresh Milk"
+                data-price="32"
+                aria-label="Add Fresh Milk to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 4 -->
+        <article
+          class="fresh-product-card"
+          data-category="bakery"
+          data-name="Whole Wheat Bread"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge discount-badge">10% OFF</span>
+            <img
+              src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600"
+              alt="Whole wheat bread"
+            />
+            <button class="product-wishlist" aria-label="Add bread to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">BAKERY</span>
+            <h3>Whole Wheat Bread</h3>
+            <div class="product-rating">★★★★★ <small>(4.7)</small></div>
+            <div class="product-price-row">
+              <div><strong>₹45</strong><del>₹50</del><small>/ pack</small></div>
+              <button
+                class="add-btn"
+                data-product="Whole Wheat Bread"
+                data-price="45"
+                aria-label="Add Whole Wheat Bread to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 5 -->
+        <article
+          class="fresh-product-card"
+          data-category="vegetables"
+          data-name="Fresh Broccoli"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge">FRESH PICK</span>
+            <img
+              src="https://plus.unsplash.com/premium_photo-1702403157830-9df749dc6c1e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Fresh broccoli"
+            />
+            <button
+              class="product-wishlist"
+              aria-label="Add broccoli to wishlist"
+            >
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">VEGETABLES</span>
+            <h3>Fresh Broccoli</h3>
+            <div class="product-rating">★★★★★ <small>(4.8)</small></div>
+            <div class="product-price-row">
+              <div>
+                <strong>₹75</strong><del>₹90</del><small>/ piece</small>
+              </div>
+              <button
+                class="add-btn"
+                data-product="Fresh Broccoli"
+                data-price="75"
+                aria-label="Add Fresh Broccoli to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 6 -->
+        <article
+          class="fresh-product-card"
+          data-category="fruits"
+          data-name="Fresh Bananas"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge">POPULAR</span>
+            <img
+              src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600"
+              alt="Fresh bananas"
+            />
+            <button
+              class="product-wishlist"
+              aria-label="Add bananas to wishlist"
+            >
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">FRUITS</span>
+            <h3>Fresh Bananas</h3>
+            <div class="product-rating">★★★★☆ <small>(4.5)</small></div>
+            <div class="product-price-row">
+              <div>
+                <strong>₹50</strong><del>₹60</del><small>/ dozen</small>
+              </div>
+              <button
+                class="add-btn"
+                data-product="Fresh Bananas"
+                data-price="50"
+                aria-label="Add Fresh Bananas to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 7 -->
+        <article
+          class="fresh-product-card"
+          data-category="dairy"
+          data-name="Farm Fresh Eggs"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge discount-badge">15% OFF</span>
+            <img
+              src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?w=600"
+              alt="Farm fresh eggs"
+            />
+            <button class="product-wishlist" aria-label="Add eggs to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">DAIRY & EGGS</span>
+            <h3>Farm Fresh Eggs</h3>
+            <div class="product-rating">★★★★★ <small>(4.8)</small></div>
+            <div class="product-price-row">
+              <div>
+                <strong>₹85</strong><del>₹100</del><small>/ 6 pcs</small>
+              </div>
+              <button
+                class="add-btn"
+                data-product="Farm Fresh Eggs"
+                data-price="85"
+                aria-label="Add Farm Fresh Eggs to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 8 -->
+        <article
+          class="fresh-product-card"
+          data-category="grains"
+          data-name="Basmati Rice"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge">KITCHEN PICK</span>
+            <img
+              src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=600"
+              alt="Basmati rice"
+            />
+            <button class="product-wishlist" aria-label="Add rice to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">RICE & GRAINS</span>
+            <h3>Basmati Rice</h3>
+            <div class="product-rating">★★★★★ <small>(4.7)</small></div>
+            <div class="product-price-row">
+              <div>
+                <strong>₹140</strong><del>₹160</del><small>/ 1 kg</small>
+              </div>
+              <button
+                class="add-btn"
+                data-product="Basmati Rice"
+                data-price="140"
+                aria-label="Add Basmati Rice to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 9 -->
+        <article
+          class="fresh-product-card"
+          data-category="vegetables"
+          data-name="Fresh Carrots"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge">FRESH PICK</span>
+            <img
+              src="https://images.unsplash.com/photo-1445282768818-728615cc910a?w=600"
+              alt="Fresh carrots"
+            />
+            <button
+              class="product-wishlist"
+              aria-label="Add carrots to wishlist"
+            >
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">VEGETABLES</span>
+            <h3>Fresh Carrots</h3>
+            <div class="product-rating">★★★★☆ <small>(4.6)</small></div>
+            <div class="product-price-row">
+              <div>
+                <strong>₹55</strong><del>₹65</del><small>/ 500 g</small>
+              </div>
+              <button
+                class="add-btn"
+                data-product="Fresh Carrots"
+                data-price="55"
+                aria-label="Add Fresh Carrots to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 10 -->
+        <article
+          class="fresh-product-card"
+          data-category="fruits"
+          data-name="Fresh Oranges"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge discount-badge">15% OFF</span>
+            <img
+              src="https://images.unsplash.com/photo-1547514701-42782101795e?w=600"
+              alt="Fresh oranges"
+            />
+            <button
+              class="product-wishlist"
+              aria-label="Add oranges to wishlist"
+            >
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">FRUITS</span>
+            <h3>Fresh Oranges</h3>
+            <div class="product-rating">★★★★★ <small>(4.7)</small></div>
+            <div class="product-price-row">
+              <div>
+                <strong>₹85</strong><del>₹100</del><small>/ 1 kg</small>
+              </div>
+              <button
+                class="add-btn"
+                data-product="Fresh Oranges"
+                data-price="85"
+                aria-label="Add Fresh Oranges to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 11 -->
+        <article
+          class="fresh-product-card"
+          data-category="dairy"
+          data-name="Cheddar Cheese"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge">POPULAR</span>
+            <img
+              src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=600"
+              alt="Cheddar cheese"
+            />
+            <button
+              class="product-wishlist"
+              aria-label="Add cheese to wishlist"
+            >
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">DAIRY</span>
+            <h3>Cheddar Cheese</h3>
+            <div class="product-rating">★★★★☆ <small>(4.5)</small></div>
+            <div class="product-price-row">
+              <div>
+                <strong>₹120</strong><del>₹140</del><small>/ 200 g</small>
+              </div>
+              <button
+                class="add-btn"
+                data-product="Cheddar Cheese"
+                data-price="120"
+                aria-label="Add Cheddar Cheese to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 12
+        <article
+          class="fresh-product-card"
+          data-category="essentials"
+          data-name="Organic Honey"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge">SPECIAL PICK</span>
+            <img
+              src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?w=600"
+              alt="Organic honey"
+            />
+            <button class="product-wishlist" aria-label="Add honey to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">ESSENTIALS</span>
+            <h3>Organic Honey</h3>
+            <div class="product-rating">★★★★★ <small>(4.9)</small></div>
+            <div class="product-price-row">
+              <div>
+                <strong>₹190</strong><del>₹220</del><small>/ 500 g</small>
+              </div>
+              <button
+                class="add-btn"
+                data-product="Organic Honey"
+                data-price="190"
+                aria-label="Add Organic Honey to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article> -->
+
+        <!-- PRODUCT 13: SNACKS -->
+        <article
+          class="fresh-product-card"
+          data-category="snacks"
+          data-name="Classic Potato Chips"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge discount-badge">BESTSELLER</span>
+            <img
+              src="https://images.unsplash.com/photo-1741520149938-4f08654780ef?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Potato chips"
+            />
+            <button class="product-wishlist" aria-label="Add chips to wishlist">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">SNACKS</span>
+            <h3>Classic Potato Chips</h3>
+            <div class="product-rating">★★★★★ <small>(4.7)</small></div>
+            <div class="product-price-row">
+              <div><strong>₹30</strong><del>₹40</del><small>/ pack</small></div>
+              <button
+                class="add-btn"
+                data-product="Classic Potato Chips"
+                data-price="30"
+                aria-label="Add Classic Potato Chips to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 14: BEVERAGES -->
+        <article
+          class="fresh-product-card"
+          data-category="beverages"
+          data-name="Fresh Orange Juice"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge">REFRESHING PICK</span>
+            <img
+              src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=600"
+              alt="Orange juice"
+            />
+            <button
+              class="product-wishlist"
+              aria-label="Add orange juice to wishlist"
+            >
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">BEVERAGES</span>
+            <h3>Fresh Orange Juice</h3>
+            <div class="product-rating">★★★★★ <small>(4.8)</small></div>
+            <div class="product-price-row">
+              <div>
+                <strong>₹90</strong><del>₹110</del><small>/ 1 litre</small>
+              </div>
+              <button
+                class="add-btn"
+                data-product="Fresh Orange Juice"
+                data-price="90"
+                aria-label="Add Fresh Orange Juice to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 15: HOUSEHOLD -->
+        <article
+          class="fresh-product-card"
+          data-category="household"
+          data-name="Dishwashing Liquid"
+        >
+          <div class="fresh-product-image">
+            <span class="product-badge">HOME CARE</span>
+            <img
+              src="https://images.unsplash.com/photo-1704819177121-cd91a0d4351c?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Household cleaning essentials"
+            />
+            <button
+              class="product-wishlist"
+              aria-label="Add dishwashing liquid to wishlist"
+            >
+              <i class="fa-regular fa-heart"></i>
+            </button>
+
+            <!-- ========== BAKERY PRODUCTS ========== -->
+
+            <article
+              class="fresh-product-card"
+              data-category="bakery"
+              data-name="Butter Croissant"
+            >
+              <div class="fresh-product-image">
+                <span class="product-badge">FRESH PICK</span>
+                <img
+                  src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600"
+                  alt="Butter croissant"
+                />
+                <button
+                  class="product-wishlist"
+                  aria-label="Add croissant to wishlist"
+                >
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <div class="fresh-product-info">
+                <span class="product-category-name">BAKERY</span>
+                <h3>Butter Croissant</h3>
+                <div class="product-rating">★★★★★ <small>(4.8)</small></div>
+                <div class="product-price-row">
+                  <div>
+                    <strong>₹65</strong><del>₹75</del><small>/ piece</small>
+                  </div>
+                  <button
+                    class="add-btn"
+                    data-product="Butter Croissant"
+                    data-price="65"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="fresh-product-card"
+              data-category="bakery"
+              data-name="Fresh Baguette"
+            >
+              <div class="fresh-product-image">
+                <span class="product-badge">POPULAR</span>
+                <img
+                  src="https://images.unsplash.com/photo-1677329175333-c08df2a3181d?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                  alt="Fresh baguette"
+                />
+                <button
+                  class="product-wishlist"
+                  aria-label="Add baguette to wishlist"
+                >
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <div class="fresh-product-info">
+                <span class="product-category-name">BAKERY</span>
+                <h3>Fresh Baguette</h3>
+                <div class="product-rating">★★★★☆ <small>(4.6)</small></div>
+                <div class="product-price-row">
+                  <div>
+                    <strong>₹80</strong><del>₹95</del><small>/ pack</small>
+                  </div>
+                  <button
+                    class="add-btn"
+                    data-product="Fresh Baguette"
+                    data-price="80"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- ========== RICE & GRAINS PRODUCTS ========== -->
+
+            <article
+              class="fresh-product-card"
+              data-category="grains"
+              data-name="Premium Brown Rice"
+            >
+              <div class="fresh-product-image">
+                <span class="product-badge">HEALTHY PICK</span>
+                <img
+                  src="https://plus.unsplash.com/premium_photo-1671130295823-78f170465794?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                  alt="Brown rice"
+                />
+                <button
+                  class="product-wishlist"
+                  aria-label="Add brown rice to wishlist"
+                >
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <div class="fresh-product-info">
+                <span class="product-category-name">RICE & GRAINS</span>
+                <h3>Premium Brown Rice</h3>
+                <div class="product-rating">★★★★★ <small>(4.7)</small></div>
+                <div class="product-price-row">
+                  <div>
+                    <strong>₹180</strong><del>₹210</del><small>/ 1 kg</small>
+                  </div>
+                  <button
+                    class="add-btn"
+                    data-product="Premium Brown Rice"
+                    data-price="180"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="fresh-product-card"
+              data-category="grains"
+              data-name="Rolled Oats"
+            >
+              <div class="fresh-product-image">
+                <span class="product-badge">DAILY PICK</span>
+                <img
+                  src="https://plus.unsplash.com/premium_photo-1681826644701-2c40b5596e50?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                  alt="Rolled oats"
+                />
+                <button
+                  class="product-wishlist"
+                  aria-label="Add oats to wishlist"
+                >
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <div class="fresh-product-info">
+                <span class="product-category-name">RICE & GRAINS</span>
+                <h3>Rolled Oats</h3>
+                <div class="product-rating">★★★★☆ <small>(4.5)</small></div>
+                <div class="product-price-row">
+                  <div>
+                    <strong>₹120</strong><del>₹145</del><small>/ 500 g</small>
+                  </div>
+                  <button
+                    class="add-btn"
+                    data-product="Rolled Oats"
+                    data-price="120"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- ========== SNACKS PRODUCTS ========== -->
+
+            <article
+              class="fresh-product-card"
+              data-category="snacks"
+              data-name="Salted Potato Chips"
+            >
+              <div class="fresh-product-image">
+                <span class="product-badge discount-badge">15% OFF</span>
+                <img
+                  src="https://images.unsplash.com/photo-1760997707695-f0b5527e5de9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                  alt="Potato chips"
+                />
+                <button
+                  class="product-wishlist"
+                  aria-label="Add potato chips to wishlist"
+                >
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <div class="fresh-product-info">
+                <span class="product-category-name">SNACKS</span>
+                <h3>Salted Potato Chips</h3>
+                <div class="product-rating">★★★★★ <small>(4.7)</small></div>
+                <div class="product-price-row">
+                  <div>
+                    <strong>₹30</strong><del>₹35</del><small>/ pack</small>
+                  </div>
+                  <button
+                    class="add-btn"
+                    data-product="Salted Potato Chips"
+                    data-price="30"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="fresh-product-card"
+              data-category="snacks"
+              data-name="Fresh Popcorn"
+            >
+              <div class="fresh-product-image">
+                <span class="product-badge">POPULAR</span>
+                <img
+                  src="https://images.unsplash.com/photo-1578849278619-e73505e9610f?w=600"
+                  alt="Popcorn"
+                />
+                <button
+                  class="product-wishlist"
+                  aria-label="Add popcorn to wishlist"
+                >
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <div class="fresh-product-info">
+                <span class="product-category-name">SNACKS</span>
+                <h3>Classic Popcorn</h3>
+                <div class="product-rating">★★★★☆ <small>(4.6)</small></div>
+                <div class="product-price-row">
+                  <div>
+                    <strong>₹55</strong><del>₹65</del><small>/ pack</small>
+                  </div>
+                  <button
+                    class="add-btn"
+                    data-product="Classic Popcorn"
+                    data-price="55"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- ========== BEVERAGES PRODUCTS ========== -->
+
+            <article
+              class="fresh-product-card"
+              data-category="beverages"
+              data-name="Fresh Mango Juice"
+            >
+              <div class="fresh-product-image">
+                <span class="product-badge">FRESH PICK</span>
+                <img
+                  src="https://images.unsplash.com/photo-1697642452436-9c40773cbcbb?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                  alt="Fresh fruit juice"
+                />
+                <button
+                  class="product-wishlist"
+                  aria-label="Add mango juice to wishlist"
+                >
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <div class="fresh-product-info">
+                <span class="product-category-name">BEVERAGES</span>
+                <h3>Fresh Mango Juice</h3>
+                <div class="product-rating">★★★★★ <small>(4.8)</small></div>
+                <div class="product-price-row">
+                  <div>
+                    <strong>₹90</strong><del>₹110</del><small>/ 1 litre</small>
+                  </div>
+                  <button
+                    class="add-btn"
+                    data-product="Fresh Mango Juice"
+                    data-price="90"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="fresh-product-card"
+              data-category="beverages"
+              data-name="Fresh Lemon Drink"
+            >
+              <div class="fresh-product-image">
+                <span class="product-badge">REFRESHING PICK</span>
+                <img
+                  src="https://plus.unsplash.com/premium_photo-1721780793069-5576631f1b46?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                  alt="Refreshing lemon drink"
+                />
+                <button
+                  class="product-wishlist"
+                  aria-label="Add lemon drink to wishlist"
+                >
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <div class="fresh-product-info">
+                <span class="product-category-name">BEVERAGES</span>
+                <h3>Fresh Lemon Drink</h3>
+                <div class="product-rating">★★★★☆ <small>(4.5)</small></div>
+                <div class="product-price-row">
+                  <div>
+                    <strong>₹45</strong><del>₹55</del><small>/ bottle</small>
+                  </div>
+                  <button
+                    class="add-btn"
+                    data-product="Fresh Lemon Drink"
+                    data-price="45"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- ========== HOUSEHOLD ESSENTIALS PRODUCTS ========== -->
+
+            <article
+              class="fresh-product-card"
+              data-category="household"
+              data-name="Multi Purpose Cleaner"
+            >
+              <div class="fresh-product-image">
+                <span class="product-badge">HOME CARE</span>
+                <img
+                  src="https://plus.unsplash.com/premium_photo-1765806286748-2036017d1a9e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                  alt="Cleaning products"
+                />
+                <button
+                  class="product-wishlist"
+                  aria-label="Add cleaner to wishlist"
+                >
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <div class="fresh-product-info">
+                <span class="product-category-name">HOUSEHOLD ESSENTIALS</span>
+                <h3>Multi Purpose Cleaner</h3>
+                <div class="product-rating">★★★★★ <small>(4.7)</small></div>
+                <div class="product-price-row">
+                  <div>
+                    <strong>₹150</strong><del>₹180</del><small>/ bottle</small>
+                  </div>
+                  <button
+                    class="add-btn"
+                    data-product="Multi Purpose Cleaner"
+                    data-price="150"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="fresh-product-card"
+              data-category="household"
+              data-name="Dishwashing Soap"
+            >
+              <div class="fresh-product-image">
+                <span class="product-badge">DAILY ESSENTIAL</span>
+                <img
+                  src="https://images.unsplash.com/photo-1571134870096-90431a680fa9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                  alt="Household cleaning supplies"
+                />
+                <button
+                  class="product-wishlist"
+                  aria-label="Add dishwashing soap to wishlist"
+                >
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <div class="fresh-product-info">
+                <span class="product-category-name">HOUSEHOLD ESSENTIALS</span>
+                <h3>Dishwashing Soap</h3>
+                <div class="product-rating">★★★★☆ <small>(4.6)</small></div>
+                <div class="product-price-row">
+                  <div>
+                    <strong>₹85</strong><del>₹100</del><small>/ bottle</small>
+                  </div>
+                  <button
+                    class="add-btn"
+                    data-product="Dishwashing Soap"
+                    data-price="85"
+                  >
+                    <i class="fa-solid fa-plus"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="fresh-product-info">
+            <span class="product-category-name">HOUSEHOLD ESSENTIALS</span>
+            <h3>Dishwashing Liquid</h3>
+            <div class="product-rating">★★★★☆ <small>(4.6)</small></div>
+            <div class="product-price-row">
+              <div>
+                <strong>₹110</strong><del>₹130</del><small>/ 500 ml</small>
+              </div>
+              <button
+                class="add-btn"
+                data-product="Dishwashing Liquid"
+                data-price="110"
+                aria-label="Add Dishwashing Liquid to cart"
+              >
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="no-products" id="noProducts" hidden>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <h3>No products found</h3>
+        <p>Try another search or select a different category.</p>
+        <button id="resetProducts">Show All Products</button>
+      </div>
+    </section>
+
+    <!-- FRESHNESS EDITORIAL SECTION -->
+    <section class="fresh-editorial">
+      <div class="editorial-image">
+        <img
+          src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1000"
+          alt="A colourful selection of fresh vegetables"
+        />
+      </div>
+
+      <div class="editorial-content">
+        <span class="products-eyebrow">A NOTE FROM FRESHNEST</span>
+
+        <h2>Make Room for <em>Freshness.</em></h2>
+
+        <p>
+          From the ingredients in your everyday meals to the little treats you
+          love, discover products that bring variety and convenience to your
+          kitchen.
+        </p>
+
+        <a href="categories.html" class="editorial-link">
+          Explore all categories
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="products-newsletter">
+      <div class="newsletter-decoration">
+        <i class="fa-solid fa-envelope-open-text"></i>
+      </div>
+
+      <div class="newsletter-content">
+        <span class="products-eyebrow">A LITTLE FRESHNESS IN YOUR INBOX</span>
+        <h2>Stay in the FreshNest Loop.</h2>
+        <p>
+          Get updates about new collections, grocery inspiration and special
+          offers.
+        </p>
+
+        <form id="productsNewsletter">
+          <input
+            type="email"
+            id="newsletterEmail"
+            placeholder="Enter your email address"
+            required
+          />
+          <button type="submit">
+            Subscribe <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+
+        <small id="newsletterMessage"> No spam. Just a little goodness. </small>
+      </div>
+    </section>
+
+    <!-- PRODUCT QUANTITY MODAL -->
+    <div class="quantity-modal-overlay" id="quantityModal">
+      <div class="quantity-modal">
+        <button class="quantity-close" id="closeQuantityModal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <span class="quantity-modal-eyebrow">FRESHNEST BASKET</span>
+
+        <div class="quantity-product-details">
+          <img id="modalProductImage" src="" alt="Selected product" />
+
+          <div>
+            <h3 id="modalProductName">Product Name</h3>
+            <p id="modalProductPrice">₹0 / unit</p>
+          </div>
+        </div>
+
+        <div class="quantity-selector-area">
+          <label>Select Quantity</label>
+
+          <div class="quantity-selector">
+            <button type="button" id="decreaseQty">
+              <i class="fa-solid fa-minus"></i>
+            </button>
+
+            <input
+              type="number"
+              id="productQuantity"
+              value="1"
+              min="1"
+              max="99"
+            />
+
+            <button type="button" id="increaseQty">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="quantity-total">
+          <span>Total Amount</span>
+          <strong id="modalTotalAmount">₹0</strong>
+        </div>
+
+        <button type="button" class="modal-add-cart-btn" id="confirmAddToCart">
+          Add to Cart
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+        <p class="quantity-modal-note">
+          <i class="fa-solid fa-check-circle"></i>
+          Fresh choices, just for you.
+        </p>
+      </div>
+    </div>
+
+    <!-- FOOTER: EXACT SAME AS HOME PAGE -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo footer-logo">
+            F✳ fresh<span>nest</span>
+          </a>
+
+          <p>
+            Fresh choices for happier homes. Your everyday grocery destination.
+          </p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">Our Story</a>
+          <a href="products.html">All Products</a>
+          <a href="categories.html">Categories</a>
+        </div>
+
+        <div>
+          <h3>Customer Care</h3>
+          <a href="contact.html">Contact Us</a>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="checkout.html">Checkout</a>
+        </div>
+
+        <div>
+          <h3>Say Hello</h3>
+          <p>✉ hello@freshnest.com</p>
+          <p>☎ +91 98765 43210</p>
+          <p>⌂ Mumbai, Maharashtra</p>
+          <p>Mon–Sun · 8 AM–10 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 FreshNest. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+      ↑
+    </button>
+
+    <div id="toast" class="toast"></div>
+
+    <!-- COMMON WEBSITE JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+    <!-- PRODUCTS PAGE JAVASCRIPT -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const cards = Array.from(
+          document.querySelectorAll(".fresh-product-card")
+        );
+
+        const categoryButtons = document.querySelectorAll(
+          ".filter-btn, .category-tile"
+        );
+
+        const searchInput = document.getElementById("productSearch");
+        const sortSelect = document.getElementById("productSort");
+        const productGrid = document.getElementById("productGrid");
+        const productCount = document.getElementById("productCount");
+        const noProducts = document.getElementById("noProducts");
+
+        let selectedCategory = "all";
+
+        const urlParams = new URLSearchParams(window.location.search);
+        const urlCategory = urlParams.get("category");
+
+        const validCategories = [
+          "fruits",
+          "vegetables",
+          "dairy",
+          "bakery",
+          "grains",
+          "snacks",
+          "beverages",
+          "household",
+        ];
+
+        if (validCategories.includes(urlCategory)) {
+          selectedCategory = urlCategory;
+        }
+
+        // Normalize category names for reliable searching
+        function normalize(value) {
+          return value
+            .toLowerCase()
+            .trim()
+            .replace(/&/g, " ")
+            .replace(/\s+/g, " ")
+            .replace(/fruits/g, "fruit")
+            .replace(/vegetables/g, "vegetable")
+            .replace(/household essentials/g, "household");
+        }
+
+        function updateCategoryButtons(category) {
+          document
+            .querySelectorAll(".filter-btn, .category-tile")
+            .forEach((button) => {
+              button.classList.toggle(
+                "active",
+                button.dataset.category === category
+              );
+            });
+        }
+
+        function filterProducts() {
+          const searchText = normalize(searchInput.value);
+
+          let visibleCards = cards.filter((card) => {
+            const category = normalize(card.dataset.category);
+            const name = normalize(card.dataset.name);
+
+            const categoryLabel = normalize(
+              card.querySelector(".product-category-name").textContent
+            );
+
+            const categoryMatch =
+              selectedCategory === "all" ||
+              card.dataset.category === selectedCategory;
+
+            const searchMatch =
+              searchText === "" ||
+              name.includes(searchText) ||
+              category.includes(searchText) ||
+              categoryLabel.includes(searchText);
+
+            return categoryMatch && searchMatch;
+          });
+
+          // Sorting
+          const sortValue = sortSelect.value;
+
+          if (sortValue === "low") {
+            visibleCards.sort(
+              (a, b) =>
+                Number(a.querySelector(".add-btn").dataset.price) -
+                Number(b.querySelector(".add-btn").dataset.price)
+            );
+          }
+
+          if (sortValue === "high") {
+            visibleCards.sort(
+              (a, b) =>
+                Number(b.querySelector(".add-btn").dataset.price) -
+                Number(a.querySelector(".add-btn").dataset.price)
+            );
+          }
+
+          if (sortValue === "name") {
+            visibleCards.sort((a, b) =>
+              a.dataset.name.localeCompare(b.dataset.name)
+            );
+          }
+
+          // Hide all cards first
+          cards.forEach((card) => {
+            card.hidden = true;
+            card.style.display = "none";
+          });
+
+          // Display matching cards
+          visibleCards.forEach((card) => {
+            card.hidden = false;
+            card.style.display = "";
+            productGrid.appendChild(card);
+          });
+
+          productCount.textContent = visibleCards.length;
+          noProducts.hidden = visibleCards.length !== 0;
+        }
+
+        // Category buttons
+        categoryButtons.forEach((button) => {
+          button.addEventListener("click", function () {
+            selectedCategory = this.dataset.category;
+
+            // Clear previous search when category is selected
+            searchInput.value = "";
+
+            updateCategoryButtons(selectedCategory);
+            filterProducts();
+
+            document
+              .getElementById("all-products")
+              .scrollIntoView({ behavior: "smooth" });
+          });
+        });
+
+        // Search input
+        searchInput.addEventListener("input", function () {
+          // Searching should include all categories
+          selectedCategory = "all";
+          updateCategoryButtons("all");
+
+          filterProducts();
+        });
+
+        // Sorting
+        sortSelect.addEventListener("change", filterProducts);
+
+        // Reset button
+        document
+          .getElementById("resetProducts")
+          .addEventListener("click", function () {
+            selectedCategory = "all";
+            searchInput.value = "";
+            sortSelect.value = "default";
+
+            updateCategoryButtons("all");
+            filterProducts();
+          });
+
+        // Read search keyword from URL
+        const params = new URLSearchParams(window.location.search);
+        const urlSearch = params.get("search");
+
+        if (urlSearch) {
+          searchInput.value = urlSearch;
+          selectedCategory = "all";
+          updateCategoryButtons("all");
+        }
+
+        // Wishlist demo
+        document.querySelectorAll(".product-wishlist").forEach((button) => {
+          button.addEventListener("click", function () {
+            const icon = this.querySelector("i");
+            const active = icon.classList.contains("fa-solid");
+
+            icon.classList.toggle("fa-solid", !active);
+            icon.classList.toggle("fa-regular", active);
+
+            this.classList.toggle("wishlisted", !active);
+          });
+        });
+
+        // Newsletter demo
+        const newsletterForm = document.getElementById("productsNewsletter");
+
+        newsletterForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          const email = document.getElementById("newsletterEmail");
+          const message = document.getElementById("newsletterMessage");
+
+          if (!email.checkValidity()) {
+            email.reportValidity();
+            return;
+          }
+
+          message.textContent = "Thank you for subscribing!";
+          email.value = "";
+        });
+
+        // Initial filtering
+        filterProducts();
+      });
+
+      // ======================================
+      // FRESHNEST PRODUCT QUANTITY POPUP
+      // ======================================
+
+      document.addEventListener("DOMContentLoaded", function () {
+        const modal = document.getElementById("quantityModal");
+        const closeBtn = document.getElementById("closeQuantityModal");
+        const decreaseBtn = document.getElementById("decreaseQty");
+        const increaseBtn = document.getElementById("increaseQty");
+        const quantityInput = document.getElementById("productQuantity");
+
+        const modalName = document.getElementById("modalProductName");
+        const modalPrice = document.getElementById("modalProductPrice");
+        const modalImage = document.getElementById("modalProductImage");
+        const totalAmount = document.getElementById("modalTotalAmount");
+        const confirmBtn = document.getElementById("confirmAddToCart");
+
+        let selectedProduct = null;
+        let selectedPrice = 0;
+        let selectedImage = "";
+
+        function updateTotal() {
+          let quantity = Number(quantityInput.value);
+
+          if (!Number.isInteger(quantity) || quantity < 1) {
+            quantity = 1;
+            quantityInput.value = 1;
+          }
+
+          if (quantity > 99) {
+            quantity = 99;
+            quantityInput.value = 99;
+          }
+
+          totalAmount.textContent =
+            "₹" + (selectedPrice * quantity).toLocaleString("en-IN");
+        }
+
+        // Open popup when product plus button is clicked
+        document.querySelectorAll(".add-btn").forEach((button) => {
+          button.addEventListener("click", function () {
+            const card = this.closest(".fresh-product-card");
+
+            selectedProduct = this.dataset.product;
+            selectedPrice = Number(this.dataset.price);
+            selectedImage = card.querySelector(".fresh-product-image img").src;
+
+            modalName.textContent = selectedProduct;
+            modalPrice.textContent = "₹" + selectedPrice + " / unit";
+
+            modalImage.src = card.querySelector(".fresh-product-image img").src;
+            modalImage.alt = selectedProduct;
+
+            quantityInput.value = 1;
+
+            updateTotal();
+
+            modal.classList.add("active");
+            document.body.style.overflow = "hidden";
+          });
+        });
+
+        // Increase quantity
+        increaseBtn.addEventListener("click", function () {
+          let quantity = Number(quantityInput.value) || 1;
+
+          if (quantity < 99) {
+            quantityInput.value = quantity + 1;
+            updateTotal();
+          }
+        });
+
+        // Decrease quantity
+        decreaseBtn.addEventListener("click", function () {
+          let quantity = Number(quantityInput.value) || 1;
+
+          if (quantity > 1) {
+            quantityInput.value = quantity - 1;
+            updateTotal();
+          }
+        });
+
+        // Manual quantity input
+        quantityInput.addEventListener("input", updateTotal);
+        quantityInput.addEventListener("change", updateTotal);
+
+        // Close popup
+        function closeModal() {
+          modal.classList.remove("active");
+          document.body.style.overflow = "";
+        }
+
+        closeBtn.addEventListener("click", closeModal);
+
+        modal.addEventListener("click", function (event) {
+          if (event.target === modal) {
+            closeModal();
+          }
+        });
+
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape" && modal.classList.contains("active")) {
+            closeModal();
+          }
+        });
+
+        // Confirm and add selected quantity to cart
+        confirmBtn.addEventListener("click", function () {
+          if (!selectedProduct || !selectedPrice) return;
+
+          const quantity = Number(quantityInput.value);
+
+          if (!Number.isInteger(quantity) || quantity < 1 || quantity > 99) {
+            quantityInput.value = 1;
+            updateTotal();
+            return;
+          }
+
+          const cart = getCart();
+
+          const existing = cart.find((item) => item.name === selectedProduct);
+
+          if (existing) {
+            existing.quantity += quantity;
+            existing.image = selectedImage;
+          } else {
+            cart.push({
+              name: selectedProduct,
+              price: selectedPrice,
+              quantity: quantity,
+              image: selectedImage,
+            });
+          }
+
+          saveCart(cart);
+          updateCartCount();
+
+          showToast(`${selectedProduct} × ${quantity} added to your basket`);
+
+          closeModal();
+        });
+      });
+    </script>
+  </body>
+</html>

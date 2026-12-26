@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Account | FreshNest</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/my-account.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+      🌿 Freshness at your doorstep | Free delivery on orders above ₹499
+      <a href="products.html">Shop Now</a>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="top">
+      <a href="index.html" class="logo">
+        <span>F✳</span>
+        fresh<span>nest</span>
+        <small>GOOD FOOD. GOOD MOOD.</small>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+      >
+        ☰
+      </button>
+
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <!-- SEARCH -->
+        <form id="searchForm">
+          <input
+            type="search"
+            id="siteSearch"
+            placeholder="Search groceries..."
+          />
+        </form>
+
+        <!-- CART -->
+        <a href="cart.html" class="cart">
+          🛒 Cart <span id="cartCount">0</span>
+        </a>
+
+        <!-- PROFILE DROPDOWN -->
+        <div class="profile-dropdown" id="profileDropdown">
+          <button
+            type="button"
+            class="profile-icon-btn"
+            id="profileToggle"
+            aria-label="Account menu"
+            aria-expanded="false"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="3.5"></circle>
+              <path d="M5 20c.5-4 3-6 7-6s6.5 2 7 6"></path>
+            </svg>
+          </button>
+
+          <div class="profile-menu" id="profileMenu">
+            <div class="profile-menu-heading">
+              <span class="profile-menu-label">YOUR ACCOUNT</span>
+              <h3>Welcome to FreshNest!</h3>
+              <p>Login or create an account to continue.</p>
+            </div>
+
+            <div class="profile-menu-links">
+              <a href="login.html" class="profile-menu-link">
+                <span class="profile-link-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M10 17l5-5-5-5"></path>
+                    <path d="M15 12H3"></path>
+                    <path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"></path>
+                  </svg>
+                </span>
+                <span>Login</span>
+                <span class="profile-arrow">›</span>
+              </a>
+
+              <a href="register.html" class="profile-menu-link">
+                <span class="profile-link-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="9" cy="8" r="3"></circle>
+                    <path d="M3 20c.5-4 2.5-6 6-6 2 0 3.5.7 4.5 2"></path>
+                    <path d="M19 13v8M15 17h8"></path>
+                  </svg>
+                </span>
+                <span>Sign Up</span>
+                <span class="profile-arrow">›</span>
+              </a>
+            </div>
+
+            <div class="profile-menu-footer">
+              Fresh choices, happier living.
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- PAGE CONTENT -->
+    <main class="account-page">
+      <section class="account-heading">
+        <div>
+          <span class="account-eyebrow">YOUR FRESHNEST SPACE</span>
+          <h1>My <em>Account.</em></h1>
+          <p>Manage your personal details and delivery information.</p>
+        </div>
+
+        <a href="products.html" class="account-shop-link">
+          <i class="fa-solid fa-arrow-left"></i> Continue Shopping
+        </a>
+      </section>
+
+      <div class="account-layout">
+        <!-- LEFT PROFILE CARD -->
+        <aside class="account-sidebar">
+          <div class="account-avatar" id="accountAvatar">F</div>
+          <h2 id="sidebarName">FreshNest Customer</h2>
+          <p id="sidebarEmail">customer@example.com</p>
+
+          <div class="account-sidebar-divider"></div>
+
+          <a href="#personalDetails" class="account-side-link active">
+            <i class="fa-regular fa-user"></i> Personal Information
+          </a>
+
+          <a href="#deliveryAddress" class="account-side-link">
+            <i class="fa-solid fa-location-dot"></i> Delivery Address
+          </a>
+
+          <a href="my-orders.html" class="account-side-link">
+            <i class="fa-solid fa-bag-shopping"></i> My Orders
+          </a>
+
+          <button type="button" class="account-logout" id="sidebarLogout">
+            <i class="fa-solid fa-right-from-bracket"></i> Logout
+          </button>
+        </aside>
+
+        <!-- RIGHT CONTENT -->
+        <section class="account-content">
+          <form id="accountForm">
+            <!-- PERSONAL DETAILS -->
+            <div class="account-section" id="personalDetails">
+              <div class="account-section-heading">
+                <div>
+                  <span class="account-eyebrow">YOUR DETAILS</span>
+                  <h2>Personal Information</h2>
+                  <p>Keep your contact information up to date.</p>
+                </div>
+                <i class="fa-regular fa-id-card section-icon"></i>
+              </div>
+
+              <div class="account-form-grid">
+                <div class="account-field">
+                  <label for="firstName">First Name</label>
+                  <input type="text" id="firstName" required />
+                </div>
+
+                <div class="account-field">
+                  <label for="lastName">Last Name</label>
+                  <input type="text" id="lastName" required />
+                </div>
+
+                <div class="account-field">
+                  <label for="accountEmail">Email Address</label>
+                  <input type="email" id="accountEmail" readonly />
+                  <small>Email cannot be changed here.</small>
+                </div>
+
+                <div class="account-field">
+                  <label for="accountPhone">Mobile Number</label>
+                  <input
+                    type="tel"
+                    id="accountPhone"
+                    maxlength="10"
+                    pattern="[6-9][0-9]{9}"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- DELIVERY ADDRESS -->
+            <div class="account-section" id="deliveryAddress">
+              <div class="account-section-heading">
+                <div>
+                  <span class="account-eyebrow">WHERE WE DELIVER</span>
+                  <h2>Delivery Address</h2>
+                  <p>Add your preferred delivery location.</p>
+                </div>
+                <i class="fa-solid fa-location-dot section-icon"></i>
+              </div>
+
+              <div class="account-form-grid">
+                <div class="account-field full-width">
+                  <label for="addressLine">House / Flat / Building</label>
+                  <input
+                    type="text"
+                    id="addressLine"
+                    placeholder="Flat number, building name"
+                  />
+                </div>
+
+                <div class="account-field full-width">
+                  <label for="area">Street / Area / Landmark</label>
+                  <input
+                    type="text"
+                    id="area"
+                    placeholder="Street, locality or nearby landmark"
+                  />
+                </div>
+
+                <div class="account-field">
+                  <label for="city">City</label>
+                  <input type="text" id="city" placeholder="Enter city" />
+                </div>
+
+                <div class="account-field">
+                  <label for="state">State</label>
+                  <input type="text" id="state" placeholder="Enter state" />
+                </div>
+
+                <div class="account-field">
+                  <label for="pincode">PIN Code</label>
+                  <input
+                    type="text"
+                    id="pincode"
+                    maxlength="6"
+                    pattern="[0-9]{6}"
+                    placeholder="6-digit PIN code"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="account-form-message" id="accountMessage"></div>
+
+            <div class="account-form-actions">
+              <button type="reset" class="account-reset-btn">
+                Reset Changes
+              </button>
+              <button type="submit" class="account-save-btn">
+                Save Changes <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </form>
+
+          <!-- ACCOUNT INFORMATION -->
+          <div class="account-section account-info-section">
+            <div class="account-section-heading">
+              <div>
+                <span class="account-eyebrow">ACCOUNT OVERVIEW</span>
+                <h2>Account Information</h2>
+              </div>
+            </div>
+
+            <div class="account-info-grid">
+              <div>
+                <span>Customer ID</span>
+                <strong id="customerId">—</strong>
+              </div>
+              <div>
+                <span>Member Since</span>
+                <strong id="memberSince">—</strong>
+              </div>
+              <div>
+                <span>Account Status</span>
+                <strong class="account-status">
+                  <i class="fa-solid fa-circle-check"></i> Active
+                </strong>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <!-- Paste the exact common footer from your index.html here. -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo footer-logo">
+            F✳ fresh<span>nest</span>
+          </a>
+          <p>
+            Fresh choices for happier homes. Your everyday grocery destination.
+          </p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">Our Story</a>
+          <a href="products.html">All Products</a>
+          <a href="categories.html">Categories</a>
+        </div>
+        <div>
+          <h3>Customer Care</h3>
+          <a href="contact.html">Contact Us</a>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="my-orders.html">My Orders</a>
+        </div>
+        <div>
+          <h3>Say Hello</h3>
+          <p>✉ hello@freshnest.gmail.com</p>
+          <p>☎ +91 98765 43210</p>
+          <p>⌂ Mumbai, Maharashtra</p>
+          <p>Mon–Sun · 8 AM–10 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 FreshNest. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+      ↑
+    </button>
+    <div id="toast" class="toast"></div>
+
+    <script src="js/script.js"></script>
+    <script src="js/my-account.js"></script>
+  </body>
+</html>

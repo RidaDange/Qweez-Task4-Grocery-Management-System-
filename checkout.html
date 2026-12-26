@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Checkout | FreshNest</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/checkout.css" />
+  </head>
+
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+      🌿 Freshness at your doorstep | Free delivery on orders above ₹499
+      <a href="products.html">Shop Now</a>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="top">
+      <a href="index.html" class="logo">
+        <span>F✳</span>
+        fresh<span>nest</span>
+        <small>GOOD FOOD. GOOD MOOD.</small>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+      >
+        ☰
+      </button>
+
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <form id="searchForm">
+          <input
+            type="search"
+            id="siteSearch"
+            placeholder="Search groceries..."
+          />
+        </form>
+
+        <a href="cart.html" class="cart">
+          🛒 Cart <span id="cartCount">0</span>
+        </a>
+
+        <!-- PROFILE DROPDOWN -->
+        <div class="profile-dropdown" id="profileDropdown">
+          <button
+            type="button"
+            class="profile-icon-btn"
+            id="profileToggle"
+            aria-label="Account menu"
+            aria-expanded="false"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="3.5"></circle>
+              <path d="M5 20c.5-4 3-6 7-6s6.5 2 7 6"></path>
+            </svg>
+          </button>
+
+          <div class="profile-menu" id="profileMenu">
+            <div class="profile-menu-heading">
+              <span class="profile-menu-label">YOUR ACCOUNT</span>
+              <h3>Welcome to FreshNest!</h3>
+              <p>Login or create an account to continue.</p>
+            </div>
+
+            <div class="profile-menu-links">
+              <a href="login.html" class="profile-menu-link">
+                <span class="profile-link-icon">↪</span>
+                <span>Login</span>
+                <span class="profile-arrow">›</span>
+              </a>
+
+              <a href="register.html" class="profile-menu-link">
+                <span class="profile-link-icon">＋</span>
+                <span>Sign Up</span>
+                <span class="profile-arrow">›</span>
+              </a>
+            </div>
+
+            <div class="profile-menu-footer">
+              Fresh choices, happier living.
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- CHECKOUT PAGE -->
+    <main class="checkout-page">
+      <section class="checkout-heading">
+        <div>
+          <span class="checkout-eyebrow">ALMOST AT YOUR DOORSTEP</span>
+          <h1>Secure <em>Checkout.</em></h1>
+          <p>Just a few details before your fresh picks reach you.</p>
+        </div>
+
+        <a href="cart.html" class="back-to-cart">← Back to Cart</a>
+      </section>
+
+      <!-- CHECKOUT FORM -->
+      <form id="checkoutForm" novalidate>
+        <div class="checkout-layout">
+          <!-- LEFT SIDE -->
+          <div class="checkout-left">
+            <!-- CONTACT DETAILS -->
+            <section class="checkout-card">
+              <div class="checkout-card-heading">
+                <span class="step-number">01</span>
+                <div>
+                  <h2>Contact Information</h2>
+                  <p>Where can we reach you about your order?</p>
+                </div>
+              </div>
+
+              <div class="checkout-fields">
+                <div class="field-group full-width">
+                  <label for="customerName">Full Name *</label>
+                  <input
+                    type="text"
+                    id="customerName"
+                    name="customerName"
+                    placeholder="Enter your full name"
+                    required
+                  />
+                </div>
+
+                <div class="field-group">
+                  <label for="customerEmail">Email Address *</label>
+                  <input
+                    type="email"
+                    id="customerEmail"
+                    name="customerEmail"
+                    placeholder="example@email.com"
+                    required
+                  />
+                </div>
+
+                <div class="field-group">
+                  <label for="customerPhone">Mobile Number *</label>
+                  <input
+                    type="tel"
+                    id="customerPhone"
+                    name="customerPhone"
+                    placeholder="10-digit mobile number"
+                    maxlength="10"
+                    required
+                  />
+                </div>
+              </div>
+            </section>
+
+            <!-- DELIVERY ADDRESS -->
+            <section class="checkout-card">
+              <div class="checkout-card-heading">
+                <span class="step-number">02</span>
+                <div>
+                  <h2>Delivery Address</h2>
+                  <p>Tell us where you would like your groceries delivered.</p>
+                </div>
+              </div>
+
+              <div class="checkout-fields">
+                <div class="field-group full-width">
+                  <label for="address">House / Flat / Building *</label>
+                  <input
+                    type="text"
+                    id="address"
+                    name="address"
+                    placeholder="Flat number, building name"
+                    required
+                  />
+                </div>
+
+                <div class="field-group full-width">
+                  <label for="street">Street / Area / Locality *</label>
+                  <input
+                    type="text"
+                    id="street"
+                    name="street"
+                    placeholder="Enter street and locality"
+                    required
+                  />
+                </div>
+
+                <div class="field-group">
+                  <label for="city">City *</label>
+                  <input
+                    type="text"
+                    id="city"
+                    name="city"
+                    placeholder="Enter city"
+                    required
+                  />
+                </div>
+
+                <div class="field-group">
+                  <label for="state">State *</label>
+                  <select id="state" name="state" required>
+                    <option value="">Select state</option>
+                    <option>Maharashtra</option>
+                    <option>Gujarat</option>
+                    <option>Goa</option>
+                    <option>Karnataka</option>
+                    <option>Delhi</option>
+                    <option>Rajasthan</option>
+                    <option>Madhya Pradesh</option>
+                    <option>Uttar Pradesh</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+
+                <div class="field-group">
+                  <label for="pincode">PIN Code *</label>
+                  <input
+                    type="text"
+                    id="pincode"
+                    name="pincode"
+                    placeholder="6-digit PIN code"
+                    maxlength="6"
+                    required
+                  />
+                </div>
+
+                <div class="field-group">
+                  <label for="landmark">Landmark (Optional)</label>
+                  <input
+                    type="text"
+                    id="landmark"
+                    name="landmark"
+                    placeholder="Nearby landmark"
+                  />
+                </div>
+
+                <div class="field-group full-width">
+                  <label for="deliveryNote"
+                    >Delivery Instructions (Optional)</label
+                  >
+                  <textarea
+                    id="deliveryNote"
+                    name="deliveryNote"
+                    rows="3"
+                    placeholder="Any special instructions for delivery?"
+                  ></textarea>
+                </div>
+              </div>
+            </section>
+
+            <!-- PAYMENT METHOD -->
+            <section class="checkout-card">
+              <div class="checkout-card-heading">
+                <span class="step-number">03</span>
+                <div>
+                  <h2>Payment Method</h2>
+                  <p>Choose how you would like to pay.</p>
+                </div>
+              </div>
+
+              <div class="payment-options">
+                <label class="payment-option selected">
+                  <input
+                    type="radio"
+                    name="paymentMethod"
+                    value="cod"
+                    checked
+                  />
+
+                  <span class="payment-symbol">₹</span>
+
+                  <span class="payment-description">
+                    <strong>Cash on Delivery</strong>
+                    <small>Pay when your order arrives.</small>
+                  </span>
+
+                  <span class="payment-check">✓</span>
+                </label>
+
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="upi" />
+
+                  <span class="payment-symbol">⌁</span>
+
+                  <span class="payment-description">
+                    <strong>UPI Payment</strong>
+                    <small>Demo payment option. No real transaction.</small>
+                  </span>
+
+                  <span class="payment-check">✓</span>
+                </label>
+              </div>
+
+              <p class="payment-note">
+                <span>♢</span>
+                Online payment gateway integration will be added later.
+              </p>
+            </section>
+          </div>
+
+          <!-- RIGHT SIDE: ORDER SUMMARY -->
+          <aside class="checkout-right">
+            <div class="checkout-summary-card">
+              <span class="checkout-eyebrow">YOUR BASKET</span>
+              <h2>Order Summary</h2>
+
+              <div id="checkoutItems" class="checkout-items"></div>
+
+              <div class="summary-divider"></div>
+
+              <div class="checkout-price-row">
+                <span>Total Items</span>
+                <strong id="checkoutItemCount">0</strong>
+              </div>
+
+              <div class="checkout-price-row">
+                <span>Subtotal</span>
+                <strong id="checkoutSubtotal">₹0</strong>
+              </div>
+
+              <div class="checkout-price-row">
+                <span>Delivery Fee</span>
+                <strong id="checkoutDelivery">₹0</strong>
+              </div>
+
+              <div class="free-delivery-note" id="freeDeliveryNote">
+                🚚 Free delivery on orders above ₹499.
+              </div>
+
+              <div class="summary-divider"></div>
+
+              <div class="checkout-total-row">
+                <span>Total Amount</span>
+                <strong id="checkoutTotal">₹0</strong>
+              </div>
+
+              <button type="submit" class="place-order-btn" id="placeOrderBtn">
+                Place Order <span>→</span>
+              </button>
+
+              <p class="checkout-security">
+                ♢ Your order details are saved to your account.
+              </p>
+            </div>
+          </aside>
+        </div>
+
+        <div id="checkoutMessage" class="checkout-message" role="alert"></div>
+      </form>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo footer-logo">
+            F✳ fresh<span>nest</span>
+          </a>
+          <p>
+            Fresh choices for happier homes. Your everyday grocery destination.
+          </p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">Our Story</a>
+          <a href="products.html">All Products</a>
+          <a href="categories.html">Categories</a>
+        </div>
+
+        <div>
+          <h3>Customer Care</h3>
+          <a href="contact.html">Contact Us</a>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="checkout.html">Checkout</a>
+          <a href="my-orders.html">My Orders</a>
+        </div>
+
+        <div>
+          <h3>Say Hello</h3>
+          <p>✉ hello@freshnest.com</p>
+          <p>☎ +91 98765 43210</p>
+          <p>⌂ Mumbai, Maharashtra</p>
+          <p>Mon–Sun · 8 AM–10 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 FreshNest. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+      ↑
+    </button>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="js/script.js"></script>
+    <script src="js/checkout.js"></script>
+  </body>
+</html>

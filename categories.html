@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Explore Categories | FreshNest</title>
+
+    <!-- COMMON WEBSITE CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- CATEGORIES PAGE CSS -->
+    <link rel="stylesheet" href="css/categories.css" />
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FONT AWESOME -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+      🌿 Freshness at your doorstep | Free delivery on orders above ₹499
+      <a href="products.html">Shop Now</a>
+    </div>
+
+    <!-- NAVBAR: SAME AS HOME PAGE -->
+    <header class="navbar" id="top">
+      <a href="index.html" class="logo">
+        <span>F✳</span>
+        fresh<span>nest</span>
+        <small>GOOD FOOD. GOOD MOOD.</small>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle">☰</button>
+
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a class="active" href="categories.html">Categories</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <form id="searchForm">
+          <input
+            type="search"
+            id="siteSearch"
+            placeholder="Search groceries..."
+          />
+        </form>
+
+        <a href="cart.html" class="cart">
+          🛒 Cart <span id="cartCount">0</span>
+        </a>
+
+        <!-- USER PROFILE DROPDOWN -->
+        <div class="profile-dropdown" id="profileDropdown">
+          <button
+            type="button"
+            class="profile-icon-btn"
+            id="profileToggle"
+            aria-label="Open account menu"
+            aria-expanded="false"
+          >
+            <i class="fa-regular fa-user"></i>
+          </button>
+
+          <div class="profile-menu" id="profileMenu">
+            <div class="profile-menu-heading">
+              <span class="profile-menu-label">YOUR ACCOUNT</span>
+              <h3>Welcome to FreshNest!</h3>
+              <p>Login or create an account to continue.</p>
+            </div>
+
+            <div class="profile-menu-links">
+              <a href="login.html" class="profile-menu-link">
+                <span class="profile-link-icon">
+                  <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </span>
+                <span>Login</span>
+                <i class="fa-solid fa-chevron-right profile-arrow"></i>
+              </a>
+
+              <a href="register.html" class="profile-menu-link">
+                <span class="profile-link-icon">
+                  <i class="fa-solid fa-user-plus"></i>
+                </span>
+                <span>Sign Up</span>
+                <i class="fa-solid fa-chevron-right profile-arrow"></i>
+              </a>
+            </div>
+
+            <div class="profile-menu-footer">
+              <i class="fa-solid fa-leaf"></i>
+              Fresh choices, happier living.
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="category-hero">
+      <div class="category-hero-content">
+        <!-- <div class="category-breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-angle-right"></i>
+          <span>Categories</span>
+        </div> -->
+
+        <span class="category-eyebrow">
+          <i class="fa-solid fa-seedling"></i>
+          DISCOVER THE FRESHNEST COLLECTION
+        </span>
+
+        <h1>
+          Everything You
+          <span>Love to Eat.</span>
+          All in One Place.
+        </h1>
+
+        <p>
+          From farm-fresh vegetables to everyday kitchen essentials, explore
+          thoughtfully organised collections that make grocery shopping
+          delightful.
+        </p>
+
+        <div class="category-hero-buttons">
+          <a href="#browse-categories" class="category-primary-btn">
+            Explore Categories
+            <i class="fa-solid fa-arrow-down"></i>
+          </a>
+
+          <a href="products.html" class="category-secondary-btn">
+            Shop All Products
+          </a>
+        </div>
+
+        <div class="category-hero-caption">
+          <span class="caption-line"></span>
+          <span>GOOD FOOD STARTS WITH GOOD CHOICES.</span>
+        </div>
+      </div>
+
+      <div class="category-hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=1100"
+          alt="Colourful fresh produce at a grocery market"
+        />
+
+        <div class="hero-image-label">
+          <i class="fa-solid fa-leaf"></i>
+          <div>
+            <strong>Freshness, Naturally.</strong>
+            <span>Explore something good today.</span>
+          </div>
+        </div>
+
+        <div class="hero-image-number">
+          <strong>08</strong>
+          <span>CURATED<br />COLLECTIONS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORY INTRODUCTION -->
+    <section class="category-intro" id="browse-categories">
+      <div class="category-intro-left">
+        <span class="category-eyebrow">A WORLD OF GOODNESS</span>
+
+        <h2>
+          Shop by
+          <em>What You Love.</em>
+        </h2>
+      </div>
+
+      <div class="category-intro-right">
+        <p>
+          Every kitchen has its favourites. Find yours with our easy-to-explore
+          grocery collections, created to bring convenience and variety to your
+          everyday routine.
+        </p>
+      </div>
+    </section>
+
+    <!-- CATEGORY NAVIGATION -->
+    <section class="category-navigation">
+      <a href="products.html?category=fruits">
+        <i class="fa-solid fa-apple-whole"></i>
+        Fruits
+      </a>
+
+      <a href="products.html?category=vegetables">
+        <i class="fa-solid fa-carrot"></i>
+        Vegetables
+      </a>
+
+      <a href="products.html?category=dairy">
+        <i class="fa-solid fa-bottle-water"></i>
+        Dairy & Eggs
+      </a>
+
+      <a href="products.html?category=bakery">
+        <i class="fa-solid fa-bread-slice"></i>
+        Bakery
+      </a>
+
+      <a href="products.html?category=grains">
+        <i class="fa-solid fa-wheat-awn"></i>
+        Grains
+      </a>
+
+      <a href="products.html?category=snacks">
+        <i class="fa-solid fa-cookie-bite"></i>
+        Snacks
+      </a>
+
+      <a href="products.html?category=beverages">
+        <i class="fa-solid fa-mug-hot"></i>
+        Beverages
+      </a>
+
+      <a href="products.html?category=household">
+        <i class="fa-solid fa-house"></i>
+        Household
+      </a>
+    </section>
+
+    <!-- MAIN CATEGORY COLLECTION -->
+    <section class="category-collection-section">
+      <div class="category-section-heading">
+        <div>
+          <span class="category-eyebrow">EXPLORE OUR COLLECTIONS</span>
+          <h2>Fresh Finds for <em>Every Need.</em></h2>
+        </div>
+
+        <p>
+          Eight collections. Countless ways to make your everyday shopping
+          better.
+        </p>
+      </div>
+
+      <div class="category-collection-grid">
+        <!-- FRUITS -->
+        <a
+          href="products.html?category=fruits"
+          class="category-collection-card category-card-large"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=900"
+            alt="Fresh colourful fruits"
+          />
+
+          <div class="category-card-overlay">
+            <span>01 / NATURE'S SWEETNESS</span>
+            <h3>Fresh Fruits</h3>
+            <p>Colourful, juicy and naturally delightful.</p>
+            <span class="category-explore">
+              Explore Collection <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- VEGETABLES -->
+        <a
+          href="products.html?category=vegetables"
+          class="category-collection-card"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=700"
+            alt="Fresh green vegetables"
+          />
+
+          <div class="category-card-overlay">
+            <span>02 / FARM FRESH</span>
+            <h3>Vegetables</h3>
+            <p>Fresh picks for everyday cooking.</p>
+            <span class="category-explore">
+              Explore Collection <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- DAIRY -->
+        <a href="products.html?category=dairy" class="category-collection-card">
+          <img
+            src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=700"
+            alt="Fresh dairy products"
+          />
+
+          <div class="category-card-overlay">
+            <span>03 / EVERYDAY GOODNESS</span>
+            <h3>Dairy & Eggs</h3>
+            <p>Daily essentials for your kitchen.</p>
+            <span class="category-explore">
+              Explore Collection <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- BAKERY -->
+        <a
+          href="products.html?category=bakery"
+          class="category-collection-card"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=700"
+            alt="Freshly baked bread"
+          />
+
+          <div class="category-card-overlay">
+            <span>04 / BAKED WITH LOVE</span>
+            <h3>Bakery</h3>
+            <p>Warm, comforting everyday favourites.</p>
+            <span class="category-explore">
+              Explore Collection <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- GRAINS -->
+        <a
+          href="products.html?category=grains"
+          class="category-collection-card"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=700"
+            alt="Rice and grains"
+          />
+
+          <div class="category-card-overlay">
+            <span>05 / KITCHEN FOUNDATIONS</span>
+            <h3>Rice & Grains</h3>
+            <p>Everyday staples for every meal.</p>
+            <span class="category-explore">
+              Explore Collection <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- SNACKS -->
+        <a
+          href="products.html?category=snacks"
+          class="category-collection-card"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=700"
+            alt="Snacks and treats"
+          />
+
+          <div class="category-card-overlay">
+            <span>06 / LITTLE INDULGENCES</span>
+            <h3>Snacks</h3>
+            <p>Something delicious for every break.</p>
+            <span class="category-explore">
+              Explore Collection <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- BEVERAGES -->
+        <a
+          href="products.html?category=beverages"
+          class="category-collection-card"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=700"
+            alt="Refreshing beverages"
+          />
+
+          <div class="category-card-overlay">
+            <span>07 / REFRESH YOUR DAY</span>
+            <h3>Beverages</h3>
+            <p>Refreshing sips for every moment.</p>
+            <span class="category-explore">
+              Explore Collection <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- HOUSEHOLD -->
+        <a
+          href="products.html?category=household"
+          class="category-collection-card"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1543168256-418811576931?w=500"
+            alt="Household grocery essentials"
+          />
+
+          <div class="category-card-overlay">
+            <span>08 / HOME ESSENTIALS</span>
+            <h3>Household Essentials</h3>
+            <p>Little things that keep home running.</p>
+            <span class="category-explore">
+              Explore Collection <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- FEATURED CATEGORY: FRUITS -->
+    <section class="category-feature-section" id="fruits">
+      <div class="category-feature-image">
+        <img
+          src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=1000"
+          alt="Fresh seasonal fruits"
+        />
+
+        <span class="feature-image-tag">01 — FRUITS</span>
+      </div>
+
+      <div class="category-feature-content">
+        <span class="category-eyebrow">NATURE'S COLOURFUL SIDE</span>
+
+        <h2>
+          A Little
+          <em>Fruitful</em>
+          Happiness.
+        </h2>
+
+        <p>
+          Add colour to your day with a selection of fruity favourites. From
+          sweet bananas to juicy oranges, explore delicious options for your
+          everyday basket.
+        </p>
+
+        <div class="feature-product-list">
+          <span><i class="fa-solid fa-check"></i> Apples & Pears</span>
+          <span><i class="fa-solid fa-check"></i> Bananas</span>
+          <span><i class="fa-solid fa-check"></i> Citrus Fruits</span>
+          <span><i class="fa-solid fa-check"></i> Seasonal Picks</span>
+        </div>
+
+        <a href="products.html?search=fruit" class="category-feature-btn">
+          Shop Fruits <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- FEATURED CATEGORY: VEGETABLES -->
+    <section class="category-feature-section reverse-feature" id="vegetables">
+      <div class="category-feature-image">
+        <img
+          src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1000"
+          alt="Fresh vegetable selection"
+        />
+
+        <span class="feature-image-tag">02 — VEGETABLES</span>
+      </div>
+
+      <div class="category-feature-content">
+        <span class="category-eyebrow">STRAIGHT TO YOUR KITCHEN</span>
+
+        <h2>
+          Green Goodness.
+          <em>Every Day.</em>
+        </h2>
+
+        <p>
+          Give your everyday meals a fresh start with colourful vegetables and
+          kitchen favourites. Find ingredients for salads, curries and more.
+        </p>
+
+        <div class="feature-product-list">
+          <span><i class="fa-solid fa-check"></i> Leafy Greens</span>
+          <span><i class="fa-solid fa-check"></i> Root Vegetables</span>
+          <span><i class="fa-solid fa-check"></i> Everyday Vegetables</span>
+          <span><i class="fa-solid fa-check"></i> Salad Favourites</span>
+        </div>
+
+        <a href="products.html?search=vegetable" class="category-feature-btn">
+          Shop Vegetables <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- MINI CATEGORY COLLECTIONS -->
+    <section class="mini-category-section">
+      <div class="category-section-heading">
+        <div>
+          <span class="category-eyebrow">MORE TO EXPLORE</span>
+          <h2>Little Things. <em>Big Difference.</em></h2>
+        </div>
+
+        <p>Complete your basket with these everyday favourites.</p>
+      </div>
+
+      <div class="mini-category-grid">
+        <a
+          href="products.html?category=dairy"
+          class="mini-category-card"
+          id="dairy"
+        >
+          <div class="mini-category-image">
+            <img
+              src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=500"
+              alt="Dairy and eggs"
+            />
+          </div>
+
+          <div>
+            <span>03 / DAILY ESSENTIALS</span>
+            <h3>Dairy & Eggs</h3>
+            <p>Milk, butter, cheese and more.</p>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <a
+          href="products.html?category=bakery"
+          class="mini-category-card"
+          id="bakery"
+        >
+          <div class="mini-category-image">
+            <img
+              src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500"
+              alt="Fresh bakery products"
+            />
+          </div>
+
+          <div>
+            <span>04 / BAKERY CORNER</span>
+            <h3>Bakery</h3>
+            <p>Breads, buns and baked treats.</p>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <a
+          href="products.html?category=grains"
+          class="mini-category-card"
+          id="grains"
+        >
+          <div class="mini-category-image">
+            <img
+              src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=500"
+              alt="Rice and grains"
+            />
+          </div>
+
+          <div>
+            <span>05 / PANTRY FAVOURITES</span>
+            <h3>Rice & Grains</h3>
+            <p>Rice, pulses and pantry staples.</p>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <a
+          href="products.html?category=snacks"
+          class="mini-category-card"
+          id="snacks"
+        >
+          <div class="mini-category-image">
+            <img
+              src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=700"
+              alt="Snacks and treats"
+            />
+          </div>
+
+          <div>
+            <span>06 / SNACK TIME</span>
+            <h3>Snacks</h3>
+            <p>Crunchy bites and sweet treats.</p>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <a
+          href="products.html?category=beverages"
+          class="mini-category-card"
+          id="beverages"
+        >
+          <div class="mini-category-image">
+            <img
+              src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500"
+              alt="Refreshing beverages"
+            />
+          </div>
+
+          <div>
+            <span>07 / REFRESHING PICKS</span>
+            <h3>Beverages</h3>
+            <p>Juices, drinks and refreshments.</p>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <a
+          href="products.html?category=household"
+          class="mini-category-card"
+          id="household"
+        >
+          <div class="mini-category-image">
+            <img
+              src="https://images.unsplash.com/photo-1543168256-418811576931?w=500"
+              alt="Household essentials"
+            />
+          </div>
+
+          <div>
+            <span>08 / HOME CARE</span>
+            <h3>Household Essentials</h3>
+            <p>Everyday needs for your home.</p>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- SHOPPING EXPERIENCE BANNER -->
+    <section class="category-experience">
+      <div class="experience-image">
+        <img
+          src="https://images.unsplash.com/photo-1543168256-418811576931?w=900"
+          alt="Grocery shopping basket"
+        />
+      </div>
+
+      <div class="experience-content">
+        <span class="category-eyebrow">YOUR EVERYDAY GROCERY COMPANION</span>
+
+        <h2>
+          Your Basket.
+          <em>Your Choices.</em>
+          Your FreshNest.
+        </h2>
+
+        <p>
+          Build a basket that feels right for your home. Explore different
+          collections, discover your favourites and enjoy a simple shopping
+          experience.
+        </p>
+
+        <a href="products.html" class="category-primary-btn">
+          Start Shopping
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- WHY EXPLORE FRESHNEST -->
+    <section class="category-why-section">
+      <div class="category-why-heading">
+        <span class="category-eyebrow">THE FRESHNEST WAY</span>
+
+        <h2>
+          Shopping Made
+          <em>Thoughtful.</em>
+        </h2>
+
+        <p>
+          A little organisation goes a long way. Discover a more enjoyable way
+          to shop for your home.
+        </p>
+      </div>
+
+      <div class="category-why-grid">
+        <div class="category-why-card">
+          <div class="why-icon">
+            <i class="fa-solid fa-layer-group"></i>
+          </div>
+          <h3>Organised Collections</h3>
+          <p>
+            Find your everyday grocery needs in clearly arranged collections.
+          </p>
+        </div>
+
+        <div class="category-why-card">
+          <div class="why-icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+          <h3>Easy Discovery</h3>
+          <p>
+            Explore categories and discover products without unnecessary
+            searching.
+          </p>
+        </div>
+
+        <div class="category-why-card">
+          <div class="why-icon">
+            <i class="fa-solid fa-basket-shopping"></i>
+          </div>
+          <h3>Everyday Convenience</h3>
+          <p>
+            Bring different grocery favourites together in one convenient
+            shopping basket.
+          </p>
+        </div>
+
+        <div class="category-why-card">
+          <div class="why-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <h3>Made for Your Home</h3>
+          <p>Explore a variety of everyday essentials for your household.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="category-final-cta">
+      <div class="final-cta-content">
+        <span>GOOD FOOD. GOOD MOOD.</span>
+
+        <h2>
+          Ready to Fill Your
+          <em>Basket with Goodness?</em>
+        </h2>
+
+        <p>
+          Explore all FreshNest products and find something wonderful for your
+          everyday kitchen.
+        </p>
+
+        <a href="products.html">
+          Explore All Products
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER: EXACT SAME AS HOME PAGE -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo footer-logo">
+            F✳ fresh<span>nest</span>
+          </a>
+
+          <p>
+            Fresh choices for happier homes. Your everyday grocery destination.
+          </p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">Our Story</a>
+          <a href="products.html">All Products</a>
+          <a href="categories.html">Categories</a>
+        </div>
+
+        <div>
+          <h3>Customer Care</h3>
+          <a href="contact.html">Contact Us</a>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="checkout.html">Checkout</a>
+        </div>
+
+        <div>
+          <h3>Say Hello</h3>
+          <p>✉ hello@freshnest.com</p>
+          <p>☎ +91 98765 43210</p>
+          <p>⌂ Mumbai, Maharashtra</p>
+          <p>Mon–Sun · 8 AM–10 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 FreshNest. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+      ↑
+    </button>
+
+    <div id="toast" class="toast"></div>
+
+    <!-- COMMON JAVASCRIPT -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

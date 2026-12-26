@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Shopping Cart | FreshNest</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+      🌿 Freshness at your doorstep | Free delivery on orders above ₹499
+      <a href="products.html">Shop Now</a>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="top">
+      <a href="index.html" class="logo">
+        <span>F✳</span>
+        fresh<span>nest</span>
+        <small>GOOD FOOD. GOOD MOOD.</small>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle">☰</button>
+
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <form id="searchForm">
+          <input
+            type="search"
+            id="siteSearch"
+            placeholder="Search groceries..."
+          />
+        </form>
+
+        <a href="cart.html" class="cart active">
+          🛒 Cart <span id="cartCount">0</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- CART HERO -->
+    <section class="cart-hero">
+      <div>
+        <span class="cart-eyebrow">
+          <i class="fa-solid fa-basket-shopping"></i>
+          YOUR FRESHNEST BASKET
+        </span>
+
+        <h1>
+          Your Cart.
+          <em>Your Choices.</em>
+        </h1>
+
+        <p>
+          Review your favourites, make changes and get ready for a fresh
+          delivery.
+        </p>
+      </div>
+
+      <div class="cart-hero-icon">
+        <i class="fa-solid fa-basket-shopping"></i>
+      </div>
+    </section>
+
+    <!-- CART MAIN SECTION -->
+    <main class="cart-main">
+      <div class="cart-heading">
+        <div>
+          <span class="cart-eyebrow">SHOPPING SUMMARY</span>
+          <h2>Shopping Cart</h2>
+          <p id="cartItemSummary">Your basket is waiting.</p>
+        </div>
+
+        <a href="products.html" class="continue-shopping">
+          <i class="fa-solid fa-arrow-left"></i>
+          Continue Shopping
+        </a>
+      </div>
+
+      <div class="cart-layout">
+        <!-- CART ITEMS -->
+        <section class="cart-items-section">
+          <div class="cart-items-heading">
+            <span>PRODUCT</span>
+            <span>PRICE</span>
+            <span>QUANTITY</span>
+            <span>SUBTOTAL</span>
+          </div>
+
+          <div id="cartItemsContainer"></div>
+
+          <!-- EMPTY CART -->
+          <div class="empty-cart" id="emptyCart" hidden>
+            <div class="empty-cart-icon">
+              <i class="fa-solid fa-basket-shopping"></i>
+            </div>
+
+            <h3>Your basket is empty!</h3>
+
+            <p>
+              Looks like you haven't added anything to your basket yet. Explore
+              our fresh collections and find your favourites.
+            </p>
+
+            <a href="products.html" class="cart-primary-btn">
+              Explore Products
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="cart-bottom-actions" id="cartBottomActions">
+            <button id="clearCartBtn" class="clear-cart-btn">
+              <i class="fa-regular fa-trash-can"></i>
+              Clear Cart
+            </button>
+
+            <a href="products.html" class="back-shopping-link">
+              <i class="fa-solid fa-arrow-left"></i>
+              Add More Products
+            </a>
+          </div>
+        </section>
+
+        <!-- ORDER SUMMARY -->
+        <aside class="cart-summary" id="cartSummary">
+          <div class="summary-heading">
+            <span>YOUR ORDER</span>
+            <h3>Order Summary</h3>
+          </div>
+
+          <div class="summary-line">
+            <span>Items</span>
+            <strong id="summaryItems">0</strong>
+          </div>
+
+          <div class="summary-line">
+            <span>Subtotal</span>
+            <strong id="cartSubtotal">₹0</strong>
+          </div>
+
+          <div class="summary-line">
+            <span>Delivery Fee</span>
+            <strong id="deliveryFee">₹0</strong>
+          </div>
+
+          <div class="free-delivery-message" id="deliveryMessage">
+            <i class="fa-solid fa-truck-fast"></i>
+            Free delivery on orders above ₹499.
+          </div>
+
+          <div class="summary-total">
+            <span>Total Amount</span>
+            <strong id="cartTotal">₹0</strong>
+          </div>
+
+          <p class="summary-note">
+            <i class="fa-solid fa-shield-halved"></i>
+            Secure and convenient checkout.
+          </p>
+
+          <button id="checkoutBtn" class="checkout-btn">
+            Proceed to Checkout
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+
+          <div class="payment-note">
+            <i class="fa-solid fa-credit-card"></i>
+            <span>Easy and convenient payment options</span>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- SHOPPING BENEFITS -->
+    <section class="cart-benefits">
+      <div>
+        <i class="fa-solid fa-leaf"></i>
+        <h4>Fresh Choices</h4>
+        <p>Everyday grocery favourites</p>
+      </div>
+
+      <div>
+        <i class="fa-solid fa-truck-fast"></i>
+        <h4>Easy Delivery</h4>
+        <p>Convenient doorstep delivery</p>
+      </div>
+
+      <div>
+        <i class="fa-solid fa-heart"></i>
+        <h4>Made with Care</h4>
+        <p>Shopping made delightful</p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo footer-logo">
+            F✳ fresh<span>nest</span>
+          </a>
+
+          <p>
+            Fresh choices for happier homes. Your everyday grocery destination.
+          </p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">Our Story</a>
+          <a href="products.html">All Products</a>
+          <a href="categories.html">Categories</a>
+        </div>
+
+        <div>
+          <h3>Customer Care</h3>
+          <a href="contact.html">Contact Us</a>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="checkout.html">Checkout</a>
+        </div>
+
+        <div>
+          <h3>Say Hello</h3>
+          <p>✉ hello@freshnest.com</p>
+          <p>☎ +91 98765 43210</p>
+          <p>⌂ Mumbai, Maharashtra</p>
+          <p>Mon–Sun · 8 AM–10 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 FreshNest. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+      ↑
+    </button>
+
+    <div id="toast" class="toast"></div>
+
+    <!-- COMMON JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+    <!-- CART PAGE JAVASCRIPT -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const cartItemsContainer =
+          document.getElementById("cartItemsContainer");
+
+        const emptyCart = document.getElementById("emptyCart");
+
+        const cartSummary = document.getElementById("cartSummary");
+
+        const cartBottomActions = document.getElementById("cartBottomActions");
+
+        const FREE_DELIVERY_LIMIT = 499;
+        const DELIVERY_CHARGE = 40;
+
+        // function getCart() {
+        //   return readCart();
+        // }
+
+        function formatPrice(amount) {
+          return "₹" + Number(amount).toLocaleString("en-IN");
+        }
+
+        // RENDER CART ITEMS
+        function renderCart() {
+          const cart = getCart();
+
+          cartItemsContainer.innerHTML = "";
+
+          let subtotal = 0;
+          let totalItems = 0;
+
+          if (cart.length === 0) {
+            emptyCart.hidden = false;
+            cartSummary.hidden = true;
+            cartBottomActions.hidden = true;
+
+            document.getElementById("cartItemSummary").textContent =
+              "Your basket is currently empty.";
+
+            updateCartCount();
+
+            return;
+          }
+
+          emptyCart.hidden = true;
+          cartSummary.hidden = false;
+          cartBottomActions.hidden = false;
+
+          cart.forEach((item, index) => {
+            const itemPrice = Number(item.price);
+            const quantity = Number(item.quantity);
+
+            const itemTotal = itemPrice * quantity;
+
+            subtotal += itemTotal;
+            totalItems += quantity;
+
+            const productRow = document.createElement("div");
+
+            productRow.className = "cart-item";
+
+            const image = document.createElement("img");
+            image.className = "cart-item-image";
+            image.alt = item.name;
+
+            // Load saved product image from cart data
+            image.src = item.image || "images/product-placeholder.png";
+
+            const details = document.createElement("div");
+            details.className = "cart-item-details";
+
+            const name = document.createElement("h3");
+            name.textContent = item.name;
+
+            const unitPrice = document.createElement("p");
+            unitPrice.textContent = formatPrice(itemPrice) + " / unit";
+
+            const removeButton = document.createElement("button");
+            removeButton.className = "remove-item-btn";
+            removeButton.innerHTML =
+              '<i class="fa-regular fa-trash-can"></i> Remove';
+
+            removeButton.addEventListener("click", function () {
+              removeItem(index);
+            });
+
+            details.append(name, unitPrice, removeButton);
+
+            const price = document.createElement("strong");
+            price.className = "cart-unit-price";
+            price.textContent = formatPrice(itemPrice);
+
+            const quantityBox = document.createElement("div");
+            quantityBox.className = "cart-quantity";
+
+            const minus = document.createElement("button");
+            minus.type = "button";
+            minus.textContent = "−";
+            minus.setAttribute("aria-label", "Decrease quantity");
+
+            const quantityText = document.createElement("span");
+            quantityText.textContent = quantity;
+
+            const plus = document.createElement("button");
+            plus.type = "button";
+            plus.textContent = "+";
+            plus.setAttribute("aria-label", "Increase quantity");
+
+            minus.addEventListener("click", function () {
+              changeQuantity(index, -1);
+            });
+
+            plus.addEventListener("click", function () {
+              changeQuantity(index, 1);
+            });
+
+            quantityBox.append(minus, quantityText, plus);
+
+            const itemSubtotal = document.createElement("strong");
+            itemSubtotal.className = "cart-item-subtotal";
+            itemSubtotal.textContent = formatPrice(itemTotal);
+
+            productRow.append(image, details, price, quantityBox, itemSubtotal);
+
+            cartItemsContainer.appendChild(productRow);
+          });
+
+          // DELIVERY CALCULATION
+          const delivery =
+            subtotal >= FREE_DELIVERY_LIMIT ? 0 : DELIVERY_CHARGE;
+
+          const total = subtotal + delivery;
+
+          document.getElementById("summaryItems").textContent = totalItems;
+
+          document.getElementById("cartSubtotal").textContent =
+            formatPrice(subtotal);
+
+          document.getElementById("deliveryFee").textContent =
+            delivery === 0 ? "FREE" : formatPrice(delivery);
+
+          document.getElementById("cartTotal").textContent = formatPrice(total);
+
+          document.getElementById("cartItemSummary").textContent =
+            totalItems + " item(s) in your basket";
+
+          const deliveryMessage = document.getElementById("deliveryMessage");
+
+          if (delivery === 0) {
+            deliveryMessage.innerHTML =
+              '<i class="fa-solid fa-circle-check"></i> Congratulations! You unlocked free delivery.';
+          } else {
+            deliveryMessage.innerHTML =
+              '<i class="fa-solid fa-truck-fast"></i> Add ' +
+              formatPrice(FREE_DELIVERY_LIMIT - subtotal) +
+              " more for free delivery.";
+          }
+
+          updateCartCount();
+        }
+
+        // CHANGE QUANTITY
+        function changeQuantity(index, change) {
+          const cart = getCart();
+
+          if (!cart[index]) return;
+
+          cart[index].quantity += change;
+
+          if (cart[index].quantity <= 0) {
+            cart.splice(index, 1);
+          }
+
+          saveCart(cart);
+          renderCart();
+        }
+
+        // REMOVE ITEM
+        function removeItem(index) {
+          const cart = getCart();
+
+          cart.splice(index, 1);
+
+          saveCart(cart);
+          renderCart();
+
+          showToast("Product removed from your basket");
+        }
+
+        // CLEAR CART
+        document
+          .getElementById("clearCartBtn")
+          .addEventListener("click", function () {
+            if (!confirm("Are you sure you want to clear your cart?")) {
+              return;
+            }
+
+            saveCart([]);
+            renderCart();
+
+            showToast("Your basket has been cleared");
+          });
+
+        // CHECKOUT
+        document
+          .getElementById("checkoutBtn")
+          .addEventListener("click", function () {
+            const cart = getCart();
+
+            if (cart.length === 0) {
+              showToast("Your basket is empty");
+              return;
+            }
+
+            window.location.href = "checkout.html";
+          });
+
+        // INITIAL RENDER
+        renderCart();
+      });
+    </script>
+  </body>
+</html>

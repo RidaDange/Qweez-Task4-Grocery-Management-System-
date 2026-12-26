@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | FreshNest</title>
+
+    <!-- Common Home Page CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- About Page CSS -->
+    <link rel="stylesheet" href="css/about.css" />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+      🌿 Freshness at your doorstep | Free delivery on orders above ₹499
+      <a href="products.html">Shop Now</a>
+    </div>
+
+    <!-- NAVBAR: SAME AS HOME PAGE -->
+    <header class="navbar" id="top">
+      <a href="index.html" class="logo">
+        <span>F✳</span>
+        fresh<span>nest</span>
+        <small>GOOD FOOD. GOOD MOOD.</small>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle">☰</button>
+
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a class="active" href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <form id="searchForm">
+          <input
+            type="search"
+            id="siteSearch"
+            placeholder="Search groceries..."
+          />
+        </form>
+
+        <a href="cart.html" class="cart">
+          🛒 Cart <span id="cartCount">0</span>
+        </a>
+
+        <!-- USER PROFILE DROPDOWN -->
+        <div class="profile-dropdown" id="profileDropdown">
+          <button
+            type="button"
+            class="profile-icon-btn"
+            id="profileToggle"
+            aria-label="Open account menu"
+            aria-expanded="false"
+          >
+            <i class="fa-regular fa-user"></i>
+          </button>
+
+          <div class="profile-menu" id="profileMenu">
+            <div class="profile-menu-heading">
+              <span class="profile-menu-label">YOUR ACCOUNT</span>
+              <h3>Welcome to FreshNest!</h3>
+              <p>Login or create an account to continue.</p>
+            </div>
+
+            <div class="profile-menu-links">
+              <a href="login.html" class="profile-menu-link">
+                <span class="profile-link-icon">
+                  <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </span>
+                <span>Login</span>
+                <i class="fa-solid fa-chevron-right profile-arrow"></i>
+              </a>
+
+              <a href="register.html" class="profile-menu-link">
+                <span class="profile-link-icon">
+                  <i class="fa-solid fa-user-plus"></i>
+                </span>
+                <span>Sign Up</span>
+                <i class="fa-solid fa-chevron-right profile-arrow"></i>
+              </a>
+            </div>
+
+            <div class="profile-menu-footer">
+              <i class="fa-solid fa-leaf"></i>
+              Fresh choices, happier living.
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ABOUT HERO -->
+    <section class="about-hero">
+      <div class="about-hero-content">
+        <span class="about-label">GET TO KNOW US</span>
+
+        <h1>
+          More Than Groceries.
+          <span>A Fresh Way of Living.</span>
+        </h1>
+
+        <p>
+          Welcome to FreshNest, your everyday destination for grocery shopping.
+          We bring together fresh choices, daily essentials and a convenient
+          shopping experience to make everyday living a little better.
+        </p>
+
+        <div class="about-hero-buttons">
+          <a href="products.html" class="about-primary-btn">
+            Explore Products <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <a href="#our-story" class="about-secondary-btn">
+            Discover Our Story
+          </a>
+        </div>
+      </div>
+
+      <div class="about-hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=1100"
+          alt="Fresh vegetables at a grocery store"
+        />
+
+        <div class="about-image-note">
+          <i class="fa-solid fa-leaf"></i>
+          <div>
+            <strong>Fresh Choices</strong>
+            <small>For happier everyday living</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="about-story" id="our-story">
+      <div class="story-image">
+        <img
+          src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1000"
+          alt="Healthy fresh food"
+        />
+        <div class="story-image-tag">GOOD FOOD. GOOD MOOD.</div>
+      </div>
+
+      <div class="story-content">
+        <span class="about-label">OUR STORY</span>
+
+        <h2>Small Choices Can Make a <span>Big Difference.</span></h2>
+
+        <p>
+          FreshNest is built around a simple idea: grocery shopping should be
+          easy, convenient and enjoyable.
+        </p>
+
+        <p>
+          We bring everyday grocery essentials together in one place, helping
+          customers explore different categories and find the products they need
+          for their homes.
+        </p>
+
+        <p>
+          From fresh fruits and vegetables to kitchen staples, our goal is to
+          make your everyday shopping experience simpler and more comfortable.
+        </p>
+
+        <a href="products.html" class="about-text-link">
+          Explore our collection <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHT STRIP -->
+    <section class="about-highlights">
+      <div class="highlight-item">
+        <i class="fa-solid fa-carrot"></i>
+        <div>
+          <h3>Fresh Choices</h3>
+          <p>Everyday grocery essentials</p>
+        </div>
+      </div>
+
+      <div class="highlight-item">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <div>
+          <h3>Easy Shopping</h3>
+          <p>A convenient online experience</p>
+        </div>
+      </div>
+
+      <div class="highlight-item">
+        <i class="fa-solid fa-heart"></i>
+        <div>
+          <h3>Customer First</h3>
+          <p>Designed around your needs</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSION AND VISION -->
+    <section class="about-mission">
+      <div class="about-section-heading">
+        <span class="about-label">WHAT WE STAND FOR</span>
+        <h2>Our Purpose. Our Promise.</h2>
+        <p>
+          Everything we do starts with making everyday grocery shopping better.
+        </p>
+      </div>
+
+      <div class="mission-cards">
+        <div class="mission-card">
+          <div class="mission-icon">
+            <i class="fa-solid fa-bullseye"></i>
+          </div>
+          <span>01</span>
+          <h3>Our Mission</h3>
+          <p>
+            To make grocery shopping simple and convenient by bringing everyday
+            essentials together in one accessible online destination.
+          </p>
+        </div>
+
+        <div class="mission-card">
+          <div class="mission-icon">
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <span>02</span>
+          <h3>Our Vision</h3>
+          <p>
+            To build a trusted grocery shopping destination that makes everyday
+            shopping easier for households.
+          </p>
+        </div>
+
+        <div class="mission-card">
+          <div class="mission-icon">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+          </div>
+          <span>03</span>
+          <h3>Our Promise</h3>
+          <p>
+            To provide a friendly, thoughtfully designed shopping experience
+            with customer convenience at its heart.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY FRESHNEST -->
+    <section class="about-why">
+      <div class="about-section-heading">
+        <span class="about-label">THE FRESHNEST DIFFERENCE</span>
+        <h2>Why Make Us Your Grocery Destination?</h2>
+        <p>A shopping experience designed around everyday convenience.</p>
+      </div>
+
+      <div class="why-cards">
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-seedling"></i></div>
+          <h3>Fresh Selections</h3>
+          <p>Explore a variety of grocery essentials for your daily needs.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+          <h3>Easy Navigation</h3>
+          <p>Find categories and products through a simple interface.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-tags"></i></div>
+          <h3>Great Offers</h3>
+          <p>Discover special offers and value-focused selections.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+          <h3>Simple Checkout</h3>
+          <p>Review your basket and complete the demo checkout easily.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT CATEGORIES -->
+    <section class="about-collections">
+      <div class="about-section-heading">
+        <span class="about-label">A WORLD OF EVERYDAY ESSENTIALS</span>
+        <h2>Explore Our Collections</h2>
+        <p>Discover different grocery categories for your home.</p>
+      </div>
+
+      <div class="collection-grid">
+        <a href="categories.html" class="collection-card">
+          <img
+            src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=700"
+            alt="Vegetables"
+          />
+          <div class="collection-overlay">
+            <h3>Fresh Vegetables</h3>
+            <span>Explore Category →</span>
+          </div>
+        </a>
+
+        <a href="categories.html" class="collection-card">
+          <img
+            src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=700"
+            alt="Fruits"
+          />
+          <div class="collection-overlay">
+            <h3>Fresh Fruits</h3>
+            <span>Explore Category →</span>
+          </div>
+        </a>
+
+        <a href="categories.html" class="collection-card">
+          <img
+            src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=700"
+            alt="Dairy"
+          />
+          <div class="collection-overlay">
+            <h3>Dairy & Eggs</h3>
+            <span>Explore Category →</span>
+          </div>
+        </a>
+
+        <a href="categories.html" class="collection-card">
+          <img
+            src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=700"
+            alt="Bakery"
+          />
+          <div class="collection-overlay">
+            <h3>Bakery Essentials</h3>
+            <span>Explore Category →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="about-process">
+      <div class="about-section-heading">
+        <span class="about-label">SHOPPING MADE SIMPLE</span>
+        <h2>How FreshNest Works</h2>
+        <p>Your grocery shopping journey, made easy.</p>
+      </div>
+
+      <div class="process-cards">
+        <div class="process-card">
+          <span class="process-number">01</span>
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <h3>Explore</h3>
+          <p>Browse categories and discover the groceries you need.</p>
+        </div>
+
+        <div class="process-card">
+          <span class="process-number">02</span>
+          <i class="fa-solid fa-cart-plus"></i>
+          <h3>Add to Cart</h3>
+          <p>Add your selected products to your shopping basket.</p>
+        </div>
+
+        <div class="process-card">
+          <span class="process-number">03</span>
+          <i class="fa-solid fa-clipboard-check"></i>
+          <h3>Review & Checkout</h3>
+          <p>Review your cart and fill in the demo checkout form.</p>
+        </div>
+
+        <div class="process-card">
+          <span class="process-number">04</span>
+          <i class="fa-solid fa-face-smile"></i>
+          <h3>Enjoy</h3>
+          <p>Enjoy a convenient and comfortable shopping experience.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIFESTYLE BANNER -->
+    <section class="about-banner">
+      <div class="banner-content">
+        <span class="about-label">A FRESHER EVERYDAY</span>
+        <h2>Bring Home the Goodness of Fresh Choices.</h2>
+        <p>
+          Make your everyday grocery shopping a little simpler with FreshNest.
+        </p>
+
+        <a href="products.html" class="about-primary-btn">
+          Shop Our Products <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- OUR VALUES -->
+    <section class="about-values">
+      <div class="about-section-heading">
+        <span class="about-label">OUR FOUNDATION</span>
+        <h2>Values That Guide Us</h2>
+        <p>The principles behind the FreshNest experience.</p>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card">
+          <i class="fa-solid fa-handshake"></i>
+          <h3>Trust</h3>
+          <p>Creating a clear and dependable shopping experience.</p>
+        </div>
+
+        <div class="value-card">
+          <i class="fa-solid fa-star"></i>
+          <h3>Quality</h3>
+          <p>Giving importance to the products we present.</p>
+        </div>
+
+        <div class="value-card">
+          <i class="fa-solid fa-lightbulb"></i>
+          <h3>Innovation</h3>
+          <p>
+            Making online grocery shopping easier through thoughtful design.
+          </p>
+        </div>
+
+        <div class="value-card">
+          <i class="fa-solid fa-users"></i>
+          <h3>Customer Care</h3>
+          <p>Keeping customer needs at the centre of our platform.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="about-cta">
+      <span class="about-label">YOUR FRESH JOURNEY STARTS HERE</span>
+      <h2>Let's Make Everyday Shopping Better.</h2>
+      <p>Discover your everyday essentials at FreshNest.</p>
+
+      <a href="products.html" class="about-primary-btn">
+        Start Shopping <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo footer-logo">
+            F✳ fresh<span>nest</span>
+          </a>
+
+          <p>
+            Fresh choices for happier homes. Your everyday grocery destination.
+          </p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">Our Story</a>
+          <a href="products.html">All Products</a>
+          <a href="categories.html">Categories</a>
+        </div>
+
+        <div>
+          <h3>Customer Care</h3>
+          <a href="contact.html">Contact Us</a>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="checkout.html">Checkout</a>
+        </div>
+
+        <div>
+          <h3>Say Hello</h3>
+          <p>✉ hello@freshnest.com</p>
+          <p>☎ +91 98765 43210</p>
+          <p>⌂ Mumbai, Maharashtra</p>
+          <p>Mon–Sun · 8 AM–10 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 FreshNest. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+      ↑
+    </button>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

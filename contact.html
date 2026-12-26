@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Contact Us | FreshNest</title>
+
+    <!-- COMMON CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- CONTACT PAGE CSS -->
+    <link rel="stylesheet" href="css/contact.css" />
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FONT AWESOME -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+      🌿 Freshness at your doorstep | Free delivery on orders above ₹499
+      <a href="products.html">Shop Now</a>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="top">
+      <a href="index.html" class="logo">
+        <span>F✳</span>
+        fresh<span>nest</span>
+        <small>GOOD FOOD. GOOD MOOD.</small>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle">☰</button>
+
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <form id="searchForm">
+          <input
+            type="search"
+            id="siteSearch"
+            placeholder="Search groceries..."
+          />
+        </form>
+
+        <a href="cart.html" class="cart">
+          🛒 Cart <span id="cartCount">0</span>
+        </a>
+
+        <!-- USER PROFILE DROPDOWN -->
+        <div class="profile-dropdown" id="profileDropdown">
+          <button
+            type="button"
+            class="profile-icon-btn"
+            id="profileToggle"
+            aria-label="Open account menu"
+            aria-expanded="false"
+          >
+            <i class="fa-regular fa-user"></i>
+          </button>
+
+          <div class="profile-menu" id="profileMenu">
+            <div class="profile-menu-heading">
+              <span class="profile-menu-label">YOUR ACCOUNT</span>
+              <h3>Welcome to FreshNest!</h3>
+              <p>Login or create an account to continue.</p>
+            </div>
+
+            <div class="profile-menu-links">
+              <a href="login.html" class="profile-menu-link">
+                <span class="profile-link-icon">
+                  <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </span>
+                <span>Login</span>
+                <i class="fa-solid fa-chevron-right profile-arrow"></i>
+              </a>
+
+              <a href="register.html" class="profile-menu-link">
+                <span class="profile-link-icon">
+                  <i class="fa-solid fa-user-plus"></i>
+                </span>
+                <span>Sign Up</span>
+                <i class="fa-solid fa-chevron-right profile-arrow"></i>
+              </a>
+            </div>
+
+            <div class="profile-menu-footer">
+              <i class="fa-solid fa-leaf"></i>
+              Fresh choices, happier living.
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- CONTACT HERO -->
+    <section class="contact-hero">
+      <div class="contact-hero-content">
+        <span class="contact-eyebrow">
+          <i class="fa-solid fa-leaf"></i>
+          WE WOULD LOVE TO HEAR FROM YOU
+        </span>
+
+        <h1>
+          Let's Start a
+          <em>Conversation.</em>
+        </h1>
+
+        <p>
+          Have a question, suggestion or need a little help with your grocery
+          order? Our team is always happy to help make your FreshNest experience
+          better.
+        </p>
+
+        <div class="contact-hero-links">
+          <a href="#contact-form" class="contact-main-btn">
+            Get in Touch
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <a href="#contact-details" class="contact-text-btn">
+            Explore Contact Details
+          </a>
+        </div>
+
+        <div class="contact-hero-note">
+          <span></span>
+          HERE FOR YOU, EVERY DAY.
+        </div>
+      </div>
+
+      <div class="contact-hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=1100"
+          alt="Fresh vegetables and groceries"
+        />
+
+        <div class="contact-image-card">
+          <div class="contact-image-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+
+          <div>
+            <strong>We're All Ears!</strong>
+            <span>Your feedback matters to us.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT INTRO -->
+    <section class="contact-intro" id="contact-details">
+      <div>
+        <span class="contact-eyebrow">LET'S CONNECT</span>
+
+        <h2>
+          We're Just a
+          <em>Message Away.</em>
+        </h2>
+      </div>
+
+      <p>
+        Whether it's about an order, our products or simply sharing feedback,
+        choose the easiest way to reach our team.
+      </p>
+    </section>
+
+    <!-- CONTACT INFORMATION CARDS -->
+    <section class="contact-info-grid">
+      <div class="contact-info-card">
+        <div class="info-icon">
+          <i class="fa-solid fa-envelope"></i>
+        </div>
+
+        <span>DROP US A LINE</span>
+        <h3>Email Us</h3>
+
+        <p>Have a question? Send us an email.</p>
+
+        <a href="mailto:hello@freshnest.com">
+          hello@freshnest.com
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+
+      <div class="contact-info-card featured-info-card">
+        <div class="info-icon">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+
+        <span>LET'S TALK</span>
+        <h3>Call Us</h3>
+
+        <p>Our team is happy to assist you.</p>
+
+        <a href="tel:+919876543210">
+          +91 98765 43210
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+
+      <div class="contact-info-card">
+        <div class="info-icon">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+
+        <span>COME SAY HELLO</span>
+        <h3>Our Location</h3>
+
+        <p>We are based in beautiful Mumbai.</p>
+
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Mumbai+Maharashtra"
+          target="_blank"
+          rel="noopener"
+        >
+          Mumbai, Maharashtra
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM SECTION -->
+    <section class="contact-form-section" id="contact-form">
+      <div class="contact-form-left">
+        <span class="contact-eyebrow">SEND US A MESSAGE</span>
+
+        <h2>
+          Tell Us What's
+          <em>On Your Mind.</em>
+        </h2>
+
+        <p>
+          We value every message we receive. Fill in the details and let us know
+          how we can help. Our team will get back to you as soon as possible.
+        </p>
+
+        <div class="form-side-details">
+          <div class="form-side-item">
+            <div class="form-side-icon">
+              <i class="fa-regular fa-clock"></i>
+            </div>
+
+            <div>
+              <strong>Working Hours</strong>
+              <span>Monday – Sunday</span>
+              <span>8:00 AM – 10:00 PM</span>
+            </div>
+          </div>
+
+          <div class="form-side-item">
+            <div class="form-side-icon">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+
+            <div>
+              <strong>Customer Support</strong>
+              <span>We're always happy to help.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-quote">
+          "Good food brings people together. Good service keeps them smiling."
+        </div>
+      </div>
+
+      <div class="contact-form-wrapper">
+        <div class="form-heading">
+          <span>YOUR MESSAGE</span>
+          <h3>Write to FreshNest</h3>
+          <p>All fields marked with * are required.</p>
+        </div>
+
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">Full Name *</label>
+
+              <input
+                type="text"
+                id="contactName"
+                name="name"
+                placeholder="Enter your full name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Email Address *</label>
+
+              <input
+                type="email"
+                id="contactEmail"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactPhone">Phone Number</label>
+
+              <input
+                type="tel"
+                id="contactPhone"
+                name="phone"
+                placeholder="+91 98765 43210"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subject *</label>
+
+              <select id="contactSubject" name="subject" required>
+                <option value="" disabled selected>Select a subject</option>
+
+                <option value="Order Enquiry">Order Enquiry</option>
+                <option value="Product Information">Product Information</option>
+                <option value="Delivery Support">Delivery Support</option>
+                <option value="Payment Issue">Payment Issue</option>
+                <option value="Feedback">Feedback</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Your Message *</label>
+
+            <textarea
+              id="contactMessage"
+              name="message"
+              rows="6"
+              placeholder="Tell us how we can help you..."
+              required
+            ></textarea>
+          </div>
+
+          <label class="contact-checkbox">
+            <input type="checkbox" required />
+            <span> I agree to be contacted regarding my enquiry. </span>
+          </label>
+
+          <button type="submit" class="contact-submit-btn">
+            Send Message
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+
+          <p class="form-note">
+            <i class="fa-solid fa-lock"></i>
+            Your information is kept private.
+          </p>
+        </form>
+
+        <div id="contactSuccess" class="contact-success" hidden>
+          <i class="fa-solid fa-circle-check"></i>
+          <span>Thank you! Your message has been prepared.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="contact-faq-section">
+      <div class="contact-faq-heading">
+        <span class="contact-eyebrow">A LITTLE HELP</span>
+
+        <h2>
+          Frequently Asked
+          <em>Questions.</em>
+        </h2>
+
+        <p>Quick answers to some of the things you might want to know.</p>
+      </div>
+
+      <div class="contact-faq-list">
+        <details class="contact-faq-item">
+          <summary>
+            How can I track my grocery order?
+            <i class="fa-solid fa-plus"></i>
+          </summary>
+
+          <p>
+            You can check your order details through the My Orders section of
+            your account. Order tracking is subject to the availability of the
+            service.
+          </p>
+        </details>
+
+        <details class="contact-faq-item">
+          <summary>
+            What are your customer support hours?
+            <i class="fa-solid fa-plus"></i>
+          </summary>
+
+          <p>
+            Our customer support hours are Monday to Sunday, from 8:00 AM to
+            10:00 PM.
+          </p>
+        </details>
+
+        <details class="contact-faq-item">
+          <summary>
+            What should I do if I receive a damaged product?
+            <i class="fa-solid fa-plus"></i>
+          </summary>
+
+          <p>
+            Please contact our support team with your order details and
+            information about the damaged item.
+          </p>
+        </details>
+
+        <details class="contact-faq-item">
+          <summary>
+            How can I share feedback or suggestions?
+            <i class="fa-solid fa-plus"></i>
+          </summary>
+
+          <p>
+            You can use the contact form on this page or email us directly at
+            hello@freshnest.com.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="contact-final-cta">
+      <div class="contact-cta-content">
+        <span>GOOD FOOD. GOOD MOOD.</span>
+
+        <h2>
+          Your FreshNest
+          <em>Journey Starts Here.</em>
+        </h2>
+
+        <p>
+          Explore our carefully selected everyday favourites and bring a little
+          freshness home.
+        </p>
+
+        <a href="products.html">
+          Explore Our Products
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo footer-logo">
+            F✳ fresh<span>nest</span>
+          </a>
+
+          <p>
+            Fresh choices for happier homes. Your everyday grocery destination.
+          </p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">Our Story</a>
+          <a href="products.html">All Products</a>
+          <a href="categories.html">Categories</a>
+        </div>
+
+        <div>
+          <h3>Customer Care</h3>
+          <a href="contact.html">Contact Us</a>
+          <a href="cart.html">Shopping Cart</a>
+          <a href="checkout.html">Checkout</a>
+        </div>
+
+        <div>
+          <h3>Say Hello</h3>
+          <p>✉ hello@freshnest.com</p>
+          <p>☎ +91 98765 43210</p>
+          <p>⌂ Mumbai, Maharashtra</p>
+          <p>Mon–Sun · 8 AM–10 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 FreshNest. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+      ↑
+    </button>
+
+    <div id="toast" class="toast"></div>
+
+    <!-- COMMON JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+    <!-- CONTACT FORM DEMO -->
+    <script>
+      const contactForm = document.getElementById("contactForm");
+      const contactSuccess = document.getElementById("contactSuccess");
+
+      contactForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        if (!contactForm.checkValidity()) {
+          contactForm.reportValidity();
+          return;
+        }
+
+        const formData = new FormData(contactForm);
+
+        const name = formData.get("name");
+        const email = formData.get("email");
+        const phone = formData.get("phone") || "Not provided";
+        const subject = formData.get("subject");
+        const message = formData.get("message");
+
+        const emailBody =
+          "Name: " +
+          name +
+          "\n" +
+          "Email: " +
+          email +
+          "\n" +
+          "Phone: " +
+          phone +
+          "\n\n" +
+          "Message:\n" +
+          message;
+
+        const mailtoLink =
+          "mailto:hello@freshnest.com" +
+          "?subject=" +
+          encodeURIComponent(subject) +
+          "&body=" +
+          encodeURIComponent(emailBody);
+
+        contactSuccess.hidden = false;
+        contactForm.reset();
+
+        window.location.href = mailtoLink;
+      });
+    </script>
+  </body>
+</html>
